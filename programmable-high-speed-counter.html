@@ -616,6 +616,13 @@
   .cth-hero-cta .pri:hover { background: var(--cth-accent); border-color: var(--cth-accent); }
   .cth-hero-cta .sec { color: #FFC48A; border: 1.5px solid rgba(255,196,138,0.45); background: rgba(255,127,0,0.08); }
   .cth-hero-cta .sec:hover { color: #fff; border-color: #FFC48A; }
+  /* 모바일: 두 버튼을 항상 한 줄에 나란히 (긴 버튼은 칸 안에서 줄바꿈) */
+  @media (max-width: 600px) {
+    .cth-hero-cta { flex-wrap: nowrap; gap: 6px; }
+    .cth-hero-cta a { padding: 9px 12px; font-size: 12.5px; line-height: 1.35; }
+    .cth-hero-cta .sec { flex: 1 1 auto; min-width: 0; word-break: keep-all; }
+    .cth-hero-cta .pri { flex: 0 0 auto; white-space: nowrap; }
+  }
 
 </style>
 
