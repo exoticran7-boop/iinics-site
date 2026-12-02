@@ -349,12 +349,22 @@ header nav ul li a.shop-link .shop-icon {
 }
 
 @media (max-width: 768px) {
-    header nav ul > li > a.shop-link {
+    /* 모바일: 다른 메뉴와 같은 크기, 오렌지 글자 + 아이콘으로만 구분 */
+    header nav ul > li > a.shop-link,
+    header nav ul > li > a.shop-link:hover,
+    header nav ul > li > a.shop-link:focus-visible {
         display: flex;
-        justify-content: center;
-        width: auto;
-        margin: 12px 20px;
-        padding: 12px 20px;
+        justify-content: flex-start;
+        gap: 8px;
+        width: 100%;
+        margin: 0;
+        padding: 14px 20px;
         font-size: 15px;
+        line-height: normal;
+        border-radius: 0;
+        background-color: transparent;
+        color: #FF7F00;
+        box-shadow: none;
+        transform: none;
     }
 }
