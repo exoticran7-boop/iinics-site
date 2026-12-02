@@ -322,3 +322,39 @@ footer {
         font-size: 0.85rem;
     }
 }
+/* ==============================
+   Shop 버튼 (상단 메뉴 강조)
+============================== */
+header nav ul li a.shop-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 16px;
+    border-radius: 999px;
+    background-color: #FF7F00;
+    color: #fff;
+    line-height: 1;
+    box-shadow: 0 2px 6px rgba(255, 127, 0, 0.3);
+    transition: background-color .2s, transform .2s, box-shadow .2s;
+}
+header nav ul li a.shop-link:hover,
+header nav ul li a.shop-link:focus-visible {
+    background-color: #E06600;
+    color: #fff;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(255, 127, 0, 0.4);
+}
+header nav ul li a.shop-link .shop-icon {
+    flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+    header nav ul > li > a.shop-link {
+        display: flex;
+        justify-content: center;
+        width: auto;
+        margin: 12px 20px;
+        padding: 12px 20px;
+        font-size: 15px;
+    }
+}
