@@ -89,3 +89,24 @@
   bar.appendChild(close);
   document.body.insertBefore(bar, document.body.firstChild);
 })();
+
+/* ════════════════════════════════════════════════════════════
+   Shop 버튼 — 휴대폰·태블릿에서만 스마트스토어 "전체상품" 페이지로 연결
+   · PC: https://smartstore.naver.com/iinics (HTML에 적힌 주소 그대로)
+   · 모바일: 스토어 첫 화면이 네이버 로그인으로 넘어가는 문제가 있어
+             로그인 없이 열리는 전체상품 목록(/category/ALL)으로 연결합니다.
+   · 되돌리려면 이 블록만 지우면 됩니다.
+   ════════════════════════════════════════════════════════════ */
+(function () {
+  var MOBILE_SHOP_URL = 'https://smartstore.naver.com/iinics/category/ALL';
+  var ua = navigator.userAgent || '';
+  var isMobile = /Android|iPhone|iPad|iPod|Mobile|Mobi/i.test(ua) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); // iPadOS
+  if (!isMobile) return;
+  function apply() {
+    var links = document.querySelectorAll('a.shop-link');
+    for (var i = 0; i < links.length; i++) links[i].href = MOBILE_SHOP_URL;
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', apply);
+  else apply();
+})();
