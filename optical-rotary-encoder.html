@@ -461,6 +461,21 @@
     .ore-statgrid { gap: 10px; }
     .ore-stat { padding: 14px 10px 12px; }
   }
+
+  /* 구매 버튼 (다른 제품 페이지와 같은 디자인) */
+  .ore-hero-cta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+  .ore-hero-cta a {
+    display: inline-flex; align-items: center; justify-content: center; gap: 7px; text-decoration: none;
+    font: 700 13px 'Noto Sans KR', sans-serif; padding: 9px 16px; border-radius: 6px;
+  }
+  .ore-hero-cta a svg { width: 14px; height: 14px; flex-shrink: 0; }
+  .ore-hero-cta .pri { background: var(--ore-orange); color: #fff; border: 1.5px solid var(--ore-orange); }
+  @media (max-width: 960px) {
+    .ore-hero .ore-hero-cta { margin-top: 18px; }
+    .ore-hero .ore-hero-cta .pri { flex: 1 1 auto; padding: 12px 16px; font-size: 14px; }
+  }
+  /* PC: 구매·매뉴얼 버튼을 모든 제품 페이지에서 같은 너비(200px)로 통일 */
+  @media (min-width: 961px) { .ore-hero-cta a { width: 200px; justify-content: center; } }
 </style>
 
 <style>
@@ -677,6 +692,9 @@
                 shaft, fully-open hollow and closed-end built-in — with
                 60–3600 P/R resolutions.
               </p>
+              <div class="ore-hero-cta">
+                <a class="pri" href="https://smartstore.naver.com/iinics/category/d994707dd1aa4901901f25a511e323b3" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="6" cy="13.5" r="1" fill="currentColor"/><circle cx="12" cy="13.5" r="1" fill="currentColor"/><path d="M1.5 2h2l1.7 8a1 1 0 0 0 1 .8h5.6a1 1 0 0 0 1-.8L14 5H4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>구매</a>
+              </div>
             </div>
           </section>
 
