@@ -452,6 +452,26 @@
     .wre-statgrid { gap: 10px; }
     .wre-stat { padding: 14px 10px 12px; }
   }
+
+  /* ★ 모바일·태블릿(한 줄 배치) 순서: 배지 → 제품명(한/영) → 사진 → 설명 */
+  @media (max-width: 960px) {
+    .wre-hero { display: flex; flex-direction: column; align-items: stretch; }
+    .wre-hero > .wre-hero-txt { display: contents; }
+    .wre-hero .wre-badge-row    { order: 1; margin: 32px 28px 18px; }
+    .wre-hero .wre-name-kr      { order: 2; margin: 0 28px 8px; }
+    .wre-hero .wre-name-en      { order: 3; margin: 0 28px 14px; }
+    .wre-hero > .wre-hero-photo { order: 4; padding: 6px 28px 20px; }
+    .wre-hero > .wre-hero-types { order: 5; padding: 0 28px 24px; }
+    .wre-hero .wre-hero-desc    { order: 6; margin: 0 28px 8px; max-width: none; }
+    .wre-hero .wre-hero-desc-en { order: 7; margin: 0 28px 30px; max-width: none; }
+  }
+  @media (max-width: 600px) {
+    .wre-hero .wre-badge-row    { margin: 26px 20px 16px; }
+    .wre-hero .wre-name-kr, .wre-hero .wre-name-en, .wre-hero .wre-hero-desc { margin-left: 20px; margin-right: 20px; }
+    .wre-hero .wre-hero-desc-en { margin: 0 20px 26px; }
+    .wre-hero > .wre-hero-photo { padding: 4px 20px 18px; }
+    .wre-hero > .wre-hero-types { padding: 0 20px 22px; }
+  }
 </style>
 
 <style>
