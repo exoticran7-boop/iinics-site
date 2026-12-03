@@ -337,17 +337,15 @@ header nav ul li a.shop-link {
     box-shadow: 0 2px 6px rgba(255, 127, 0, 0.3);
     transition: background-color .2s, transform .2s, box-shadow .2s;
 }
-/* 마우스가 있는 기기에서만 hover 색 (휴대폰에서 누른 뒤 진한 색이 남지 않도록) */
+/* 마우스를 올리면 살짝 떠오르는 효과만 (색은 기본 주황 유지) */
 @media (hover: hover) {
 header nav ul li a.shop-link:hover {
-    background-color: #E06600;
     color: #fff;
     transform: translateY(-1px);
     box-shadow: 0 4px 10px rgba(255, 127, 0, 0.4);
 }
 }
 header nav ul li a.shop-link:focus-visible {
-    background-color: #E06600;
     color: #fff;
     transform: translateY(-1px);
     box-shadow: 0 4px 10px rgba(255, 127, 0, 0.4);
