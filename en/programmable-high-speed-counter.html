@@ -718,9 +718,9 @@
   }
   .cth-hero-cta a svg { width: 14px; height: 14px; flex-shrink: 0; }
   .cth-hero-cta .pri { background: var(--cth-orange); color: #fff; border: 1.5px solid var(--cth-orange); }
-  .cth-hero-cta .pri:hover { background: var(--cth-accent); border-color: var(--cth-accent); }
+  @media (hover: hover) { .cth-hero-cta .pri:hover { background: var(--cth-accent); border-color: var(--cth-accent); } }
   .cth-hero-cta .sec { color: #FFC48A; border: 1.5px solid rgba(255,196,138,0.45); background: rgba(255,127,0,0.08); }
-  .cth-hero-cta .sec:hover { color: #fff; border-color: #FFC48A; }
+  @media (hover: hover) { .cth-hero-cta .sec:hover { color: #fff; border-color: #FFC48A; } }
   /* 모바일: 두 버튼을 항상 한 줄에 나란히 (긴 버튼은 칸 안에서 줄바꿈) */
   @media (max-width: 600px) {
     .cth-hero-cta { flex-wrap: nowrap; gap: 6px; }
