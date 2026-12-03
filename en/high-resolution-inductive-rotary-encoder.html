@@ -808,7 +808,7 @@
     .ibe-stat { padding: 14px 10px 12px; }
   }
 
-  /* ★ 모바일·태블릿(한 줄 배치) 순서: 배지 → 제품명(한/영) → 사진 → 설명 */
+  /* ★ 모바일·태블릿(한 줄 배치) 순서: 배지 → 제품명(한/영) → 대표 사진 → 설명 → 타입별 사진 3장 */
   @media (max-width: 960px) {
     .ibe-hero { display: flex; flex-direction: column; align-items: stretch; }
     .ibe-hero > .ibe-hero-txt { display: contents; }
@@ -816,16 +816,16 @@
     .ibe-hero .ibe-name-kr      { order: 2; margin: 0 28px 8px; }
     .ibe-hero .ibe-name-en      { order: 3; margin: 0 28px 14px; }
     .ibe-hero > .ibe-hero-photo { order: 4; padding: 6px 28px 20px; }
-    .ibe-hero > .ibe-hero-types { order: 5; padding: 0 28px 24px; }
+    .ibe-hero > .ibe-hero-types { order: 8; padding: 18px 28px 30px; }
     .ibe-hero .ibe-hero-desc    { order: 6; margin: 0 28px 8px; max-width: none; }
-    .ibe-hero .ibe-hero-desc-en { order: 7; margin: 0 28px 30px; max-width: none; }
+    .ibe-hero .ibe-hero-desc-en { order: 7; margin: 0 28px 6px; max-width: none; }
   }
   @media (max-width: 600px) {
     .ibe-hero .ibe-badge-row    { margin: 26px 20px 16px; }
     .ibe-hero .ibe-name-kr, .ibe-hero .ibe-name-en, .ibe-hero .ibe-hero-desc { margin-left: 20px; margin-right: 20px; }
-    .ibe-hero .ibe-hero-desc-en { margin: 0 20px 26px; }
+    .ibe-hero .ibe-hero-desc-en { margin: 0 20px 4px; }
     .ibe-hero > .ibe-hero-photo { padding: 4px 20px 18px; }
-    .ibe-hero > .ibe-hero-types { padding: 0 20px 22px; }
+    .ibe-hero > .ibe-hero-types { padding: 16px 20px 26px; }
   }
 </style>
 <style>
