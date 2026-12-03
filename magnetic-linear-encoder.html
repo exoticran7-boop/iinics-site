@@ -481,6 +481,26 @@
     .mle-hero > .mle-hero-photo { padding: 4px 20px 18px; }
     .mle-hero > .mle-hero-types { padding: 0 20px 22px; }
   }
+
+  /* 구매 버튼 (고속 카운터·에어리어센서 페이지와 같은 디자인) */
+  .mle-hero-cta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+  .mle-hero-cta a {
+    display: inline-flex; align-items: center; justify-content: center; gap: 7px; text-decoration: none;
+    font: 700 13px 'Noto Sans KR', sans-serif; padding: 9px 16px; border-radius: 6px;
+    transition: background .2s, border-color .2s, color .2s;
+  }
+  .mle-hero-cta a svg { width: 14px; height: 14px; flex-shrink: 0; }
+  .mle-hero-cta .pri { background: var(--mle-orange); color: #fff; border: 1.5px solid var(--mle-orange); }
+  .mle-hero-cta .pri:hover { background: var(--mle-accent); border-color: var(--mle-accent); }
+  @media (max-width: 960px) {
+    .mle-hero .mle-hero-desc-en { margin-bottom: 0; }
+    .mle-hero .mle-hero-cta { order: 8; margin: 18px 28px 30px; }
+    .mle-hero .mle-hero-cta .pri { flex: 1 1 auto; padding: 12px 16px; font-size: 14px; }
+  }
+  @media (max-width: 600px) {
+    .mle-hero .mle-hero-desc-en { margin-bottom: 0; }
+    .mle-hero .mle-hero-cta { margin: 16px 20px 26px; }
+  }
 </style>
 
 <style>
@@ -669,6 +689,9 @@
                 scanning a magnetic scale. 1 µm resolution and 1 µs response for
                 precise linear positioning in CNC and semiconductor equipment.
               </p>
+              <div class="mle-hero-cta">
+                <a class="pri" href="https://smartstore.naver.com/iinics/category/020faa4c0f6c4ba9a2b3d4d384e21648" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="6" cy="13.5" r="1" fill="currentColor"/><circle cx="12" cy="13.5" r="1" fill="currentColor"/><path d="M1.5 2h2l1.7 8a1 1 0 0 0 1 .8h5.6a1 1 0 0 0 1-.8L14 5H4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>구매</a>
+              </div>
             </div>
             <div class="mle-hero-photo">
               <img src="magnetic-linear-encoder.jpg"
