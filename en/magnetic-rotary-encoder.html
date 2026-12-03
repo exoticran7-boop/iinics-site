@@ -597,6 +597,26 @@
     .mre-hero > .mre-hero-photo { padding: 4px 20px 18px; }
     .mre-hero > .mre-hero-types { padding: 0 20px 22px; }
   }
+
+  /* 구매 버튼 (다른 제품 페이지와 같은 디자인) */
+  .mre-hero-cta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+  .mre-hero-cta a {
+    display: inline-flex; align-items: center; justify-content: center; gap: 7px; text-decoration: none;
+    font: 700 13px 'Noto Sans KR', sans-serif; padding: 9px 16px; border-radius: 6px;
+  }
+  .mre-hero-cta a svg { width: 14px; height: 14px; flex-shrink: 0; }
+  .mre-hero-cta .pri { background: var(--mre-orange); color: #fff; border: 1.5px solid var(--mre-orange); }
+  @media (max-width: 960px) {
+    .mre-hero .mre-hero-desc-en { margin-bottom: 0; }
+    .mre-hero .mre-hero-cta { order: 8; margin: 18px 28px 30px; }
+    .mre-hero .mre-hero-cta .pri { flex: 1 1 auto; padding: 12px 16px; font-size: 14px; }
+  }
+  @media (max-width: 600px) {
+    .mre-hero .mre-hero-desc-en { margin-bottom: 0; }
+    .mre-hero .mre-hero-cta { margin: 16px 20px 26px; }
+  }
+  /* PC: 구매·매뉴얼 버튼을 모든 제품 페이지에서 같은 너비(200px)로 통일 */
+  @media (min-width: 961px) { .mre-hero-cta a { width: 200px; justify-content: center; } }
 </style>
 <style>
   /* ════════════════════════════════════════
@@ -766,6 +786,9 @@
                 changes. No optical parts means outstanding durability — highly
                 reliable even in dust and oil. Shaft type, Ø40/Ø50 mm.
               </p>
+              <div class="mre-hero-cta">
+                <a class="pri" href="https://smartstore.naver.com/iinics/category/e800548b32c24e939a43dc46eefe250f" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="6" cy="13.5" r="1" fill="currentColor"/><circle cx="12" cy="13.5" r="1" fill="currentColor"/><path d="M1.5 2h2l1.7 8a1 1 0 0 0 1 .8h5.6a1 1 0 0 0 1-.8L14 5H4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Buy</a>
+              </div>
 
 </div>
 <div class="mre-hero-photo">
