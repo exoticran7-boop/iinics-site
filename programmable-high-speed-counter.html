@@ -624,6 +624,27 @@
     .cth-hero-cta .pri { flex: 0 0 auto; white-space: nowrap; }
   }
 
+
+  /* ★ 모바일·태블릿(한 줄 배치) 순서: 배지 → 제품명(한/영) → 사진 → 설명 → 버튼 */
+  @media (max-width: 960px) {
+    .cth-hero { display: flex; flex-direction: column; align-items: stretch; }
+    .cth-hero > .cth-hero-txt { display: contents; }
+    .cth-hero .cth-badge-row    { order: 1; margin: 32px 28px 18px; }
+    .cth-hero .cth-name-kr      { order: 2; margin: 0 28px 8px; }
+    .cth-hero .cth-name-en      { order: 3; margin: 0 28px 14px; }
+    .cth-hero > .cth-hero-photo { order: 4; padding: 6px 28px 20px; }
+    .cth-hero .cth-hero-desc    { order: 5; margin: 0 28px 8px; max-width: none; }
+    .cth-hero .cth-hero-desc-en { order: 6; margin: 0 28px; max-width: none; }
+    .cth-hero .cth-hero-cta     { order: 7; margin: 18px 28px 30px; }
+    .cth-hero .cth-hero-cta a   { flex: 1 1 0; justify-content: center; padding: 12px 14px; font-size: 14px; }
+  }
+  @media (max-width: 600px) {
+    .cth-hero .cth-badge-row    { margin: 26px 20px 16px; }
+    .cth-hero .cth-name-kr, .cth-hero .cth-name-en,
+    .cth-hero .cth-hero-desc, .cth-hero .cth-hero-desc-en { margin-left: 20px; margin-right: 20px; }
+    .cth-hero > .cth-hero-photo { padding: 4px 20px 18px; }
+    .cth-hero .cth-hero-cta     { margin: 16px 20px 26px; }
+  }
 </style>
 
 <style>
