@@ -1,7 +1,7 @@
 /* ════════════════════════════════════════════════════════════
    기기별 Shop 링크 도우미 (상단 Shop 버튼)
    · PC             → 페이지에 적힌 주소 그대로 (…/iinics/best?cp=1)
-   · 휴대폰 · 태블릿 → https://m.smartstore.naver.com/iinics/best
+   · 휴대폰 · 태블릿 → https://smartstore.naver.com/iinics/category/ALL (수정 전 원래 주소)
    ════════════════════════════════════════════════════════════ */
 (function () {
   var ua = navigator.userAgent || '';
@@ -10,7 +10,7 @@
     (touch && /Macintosh|X11; Linux/i.test(ua));   /* 데스크톱 모드로 표시되는 iPad · 안드로이드 태블릿 */
   if (!mobile) return;
   var links = document.querySelectorAll('a.shop-link');
-  for (var i = 0; i < links.length; i++) links[i].href = 'https://m.smartstore.naver.com/iinics/best';
+  for (var i = 0; i < links.length; i++) links[i].href = 'https://smartstore.naver.com/iinics/category/ALL';
 })();
 
 /* ════════════════════════════════════════════════════════════
