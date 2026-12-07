@@ -1,4 +1,17 @@
 /* ════════════════════════════════════════════════════════════
+   모바일 Shop 링크 도우미
+   · 휴대폰/태블릿에서는 상단 Shop 버튼을 네이버 스마트스토어 모바일 주소
+     (m.smartstore.naver.com)로 연결합니다. PC 는 원래 주소 그대로 둡니다.
+   ════════════════════════════════════════════════════════════ */
+(function () {
+  if (!/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || '')) return;
+  var links = document.querySelectorAll('a.shop-link');
+  for (var i = 0; i < links.length; i++) {
+    links[i].href = 'https://m.smartstore.naver.com/iinics/best?cp=1';
+  }
+})();
+
+/* ════════════════════════════════════════════════════════════
    INICS 언어 전환 도우미 (한국어 페이지 · /en/ 영문 페이지 공용)
    · 메뉴 오른쪽 "한국어 | EN" 전환 버튼의 모양을 잡아 줍니다.
    · 방문자 브라우저 언어가 페이지 언어와 다르면 맨 위에 안내 배너를 띄웁니다.
