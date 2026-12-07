@@ -1,14 +1,22 @@
 /* ════════════════════════════════════════════════════════════
-   모바일 Shop 링크 도우미
-   · 휴대폰/태블릿에서는 상단 Shop 버튼을 네이버 스마트스토어 모바일 주소
-     (m.smartstore.naver.com)로 연결합니다. PC 는 원래 주소 그대로 둡니다.
+   기기별 Shop 링크 도우미 (상단 Shop 버튼)
+   · PC      → 페이지에 적힌 주소 그대로 (…/iinics/best?cp=1)
+   · 태블릿  → https://smartstore.naver.com/iinics/category/ALL
+   · 휴대폰  → https://m.smartstore.naver.com/iinics/best?cp=1
    ════════════════════════════════════════════════════════════ */
 (function () {
-  if (!/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || '')) return;
+  var ua = navigator.userAgent || '';
+  var touch = (navigator.maxTouchPoints || 0) > 1;
+  var tablet = /iPad|Tablet/i.test(ua) ||
+    (/Android/i.test(ua) && !/Mobile/i.test(ua)) ||
+    (touch && /Macintosh|X11; Linux/i.test(ua));   /* 데스크톱 모드로 표시되는 iPad · 안드로이드 태블릿 */
+  var phone = !tablet && /iPhone|iPod|Android|Mobile/i.test(ua);
+  var url = tablet ? 'https://smartstore.naver.com/iinics/category/ALL'
+          : phone  ? 'https://m.smartstore.naver.com/iinics/best?cp=1'
+          : '';
+  if (!url) return;
   var links = document.querySelectorAll('a.shop-link');
-  for (var i = 0; i < links.length; i++) {
-    links[i].href = 'https://m.smartstore.naver.com/iinics/best?cp=1';
-  }
+  for (var i = 0; i < links.length; i++) links[i].href = url;
 })();
 
 /* ════════════════════════════════════════════════════════════
