@@ -1,21 +1,4 @@
 /* ════════════════════════════════════════════════════════════
-   기기별 Shop 링크 도우미 (상단 Shop 버튼)
-   · PC · 태블릿 → 페이지에 적힌 주소 그대로 (https://smartstore.naver.com/iinics)
-   · 휴대폰      → https://smartstore.naver.com/iinics/category/ALL (수정 전 원래 주소)
-   ════════════════════════════════════════════════════════════ */
-(function () {
-  var ua = navigator.userAgent || '';
-  var touch = (navigator.maxTouchPoints || 0) > 1;
-  var tablet = /iPad|Tablet/i.test(ua) ||
-    (/Android/i.test(ua) && !/Mobile/i.test(ua)) ||
-    (touch && /Macintosh|X11; Linux/i.test(ua));   /* 데스크톱 모드로 표시되는 iPad · 안드로이드 태블릿 */
-  var phone = !tablet && /iPhone|iPod|Android|Mobile/i.test(ua);
-  if (!phone) return;
-  var links = document.querySelectorAll('a.shop-link');
-  for (var i = 0; i < links.length; i++) links[i].href = 'https://smartstore.naver.com/iinics/category/ALL';
-})();
-
-/* ════════════════════════════════════════════════════════════
    INICS 언어 전환 도우미 (한국어 페이지 · /en/ 영문 페이지 공용)
    · 메뉴 오른쪽 "한국어 | EN" 전환 버튼의 모양을 잡아 줍니다.
    · 방문자 브라우저 언어가 페이지 언어와 다르면 맨 위에 안내 배너를 띄웁니다.
