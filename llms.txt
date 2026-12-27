@@ -23,7 +23,7 @@
 - [IAK · 고분해능 인덕티브 베어링리스 엔코더 / High-Resolution Inductive Bearingless Encoder](https://www.iinics.com/inductive-bearingless-encoder.html): 베어링 없는 로터+스테이터 분리형 초박형 인덕티브 엔코더. 외경 Ø70~Ø100 · 중공 내경 Ø20~Ø50, 앱솔루트 최대 19bit · 인크리멘탈 최대 32,768 PPR, 정확도 ±0.05°, BiSS-C·SSI·UART·ABZ 출력. 로봇 관절·서보 모터용.
 - [IAH · 고분해능 인덕티브 로터리 엔코더 / High-Resolution Inductive Rotary Encoder](https://www.iinics.com/high-resolution-inductive-rotary-encoder.html): 샤프트(IAH50S/IAH40S)·중공축(IAH40H)·빌트인(IAH40HB) 3타입, 앱솔루트 최대 18bit · 인크리멘탈 최대 16,384 PPR, 정확도 ±0.05°, BiSS-C·SSI·UART·ABZ 출력.
 - [IA · 인덕티브 로터리 엔코더 / Inductive Rotary Encoder](https://www.iinics.com/inductive-rotary-encoder.html): 샤프트(IA50S/IA40S)·중공축(IA40H)·빌트인(IA40HB), 앱솔루트 최대 4096 · 인크리멘탈 최대 1024 PPR, 정확도 ±0.2°, BiSS-C·SSI·UART·인크리멘탈·Parallel NPN 출력.
-- [MA · 마그네틱 로터리 엔코더 / Magnetic Rotary Encoder](https://www.iinics.com/magnetic-rotary-encoder.html): 샤프트 타입 단일 구성(MA50S/MA40S), 앱솔루트 최대 4096 · 인크리멘탈 최대 1024 PPR, 정확도 ±0.2°, BiSS-C·SSI·UART·인크리멘탈·Parallel NPN 출력.
+- [MA · 마그네틱 로터리 엔코더 / Magnetic Rotary Encoder](https://www.iinics.com/magnetic-rotary-encoder.html): 샤프트(MA50S/MA40S)·중공축(MA40H)·빌트인(MA40HB) (중공축·빌트인은 옵션), 앱솔루트 최대 4096 · 인크리멘탈 최대 1024 PPR, 정확도 ±0.2°, BiSS-C·SSI·UART·인크리멘탈·Parallel NPN 출력.
 - [E · 광학식 인크리멘탈 로터리 엔코더 / Optical Incremental Rotary Encoder](https://www.iinics.com/optical-rotary-encoder.html): 샤프트(E50S/E40S)·중공축(E40H)·빌트인(E40HB), 60~3,600 P/R, 최대 응답 150kHz, A·B·Z 출력.
 - [EW · 바퀴형 로터리 엔코더 / Wheel-Type Rotary Encoder](https://www.iinics.com/wheel-rotary-encoder.html): 휠 둘레 200mm, 1펄스 = 1mm~1yd 길이 단위 측정. 컨베이어·이송장치의 이동거리·속도 측정.
 - [ML · 마그네틱 리니어 엔코더 / Magnetic Linear Incremental Encoder](https://www.iinics.com/magnetic-linear-encoder.html): 분해능 1µm~1mm(13단: 1·2·2.5·5·10·20·25·50µm · 0.1·0.2·0.25·0.5·1mm), 응답속도 1µs, 정확도 ±70µm, 자동 신호 보정, IP65/IP67. CNC·반도체 장비 직선 위치 측정.
@@ -43,8 +43,8 @@
 - [IB 에어리어 센서 매뉴얼](https://www.iinics.com/manual-area-sensor.html): PDF (한국어 · English)
 - [ML 마그네틱 리니어 엔코더 매뉴얼](https://www.iinics.com/manual-magnetic-linear-encoder.html): PDF (한국어 · English)
 - [E 광학식 로터리 엔코더 매뉴얼](https://www.iinics.com/manual-optical-rotary-encoder.html): E50S 샤프트 · E40H 중공축 PDF (한국어 · English)
-- [MA 마그네틱 로터리 엔코더 매뉴얼](https://www.iinics.com/manual-magnetic-rotary-encoder.html): 샤프트 타입, BiSS-C · SSI · UART · 인크리멘탈 PDF (한국어 · English)
-- [MA 마그네틱 로터리 패러럴 엔코더 매뉴얼](https://www.iinics.com/manual-magnetic-rotary-parallel-encoder.html): 샤프트 타입, Parallel NPN 출력 PDF (한국어 · English)
+- [MA 마그네틱 로터리 엔코더 매뉴얼](https://www.iinics.com/manual-magnetic-rotary-encoder.html): 샤프트 · 중공축 · 빌트인, BiSS-C · SSI · UART · 인크리멘탈 PDF (한국어 · English)
+- [MA 마그네틱 로터리 패러럴 엔코더 매뉴얼](https://www.iinics.com/manual-magnetic-rotary-parallel-encoder.html): 샤프트 · 중공축 · 빌트인, Parallel NPN 출력 PDF (한국어 · English)
 - [IA 인덕티브 로터리 엔코더 매뉴얼](https://www.iinics.com/manual-inductive-rotary-encoder.html): 샤프트 · 중공축 · 빌트인, BiSS-C · SSI · UART · 인크리멘탈 PDF (한국어 · English)
 - [IA 인덕티브 로터리 패러럴 엔코더 매뉴얼](https://www.iinics.com/manual-inductive-rotary-parallel-encoder.html): 샤프트 · 중공축 · 빌트인, Parallel NPN 출력 PDF (한국어 · English)
 - [EW 바퀴형 로터리 엔코더 매뉴얼](https://www.iinics.com/manual-wheel-rotary-encoder.html): PDF (한국어 · English)
