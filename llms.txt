@@ -20,8 +20,8 @@
 
 시리즈명 · 제품명 · 핵심 사양 순서입니다. 상세 사양은 각 제품 페이지에 있습니다.
 
-- [IAH · 인덕티브 베어링리스 로터리 엔코더 / Inductive Bearingless Rotary Encoder](https://www.iinics.com/inductive-bearingless-encoder.html): 베어링 없는 로터+스테이터 분리형 초박형 인덕티브 엔코더. 외경 Ø70~Ø100 · 중공 내경 Ø20~Ø50, 앱솔루트 최대 19bit · 인크리멘탈 최대 32,768 PPR, 정확도 ±0.05°(옵션 ±0.01°), BiSS-C·SSI·UART·ABZ 출력. 로봇 관절·서보 모터용.
-- [IH · 고분해능 인덕티브 로터리 엔코더 / High-Resolution Inductive Rotary Encoder](https://www.iinics.com/high-resolution-inductive-rotary-encoder.html): 샤프트(IH50S/IH40S)·중공축(IH40H)·빌트인(IH40HB) 3타입, 앱솔루트 최대 19bit · 인크리멘탈 최대 16,384 PPR, 정확도 ±0.05°, BiSS-C·SSI·UART·ABZ 출력.
+- [IAK · 인덕티브 베어링리스 로터리 엔코더 / Inductive Bearingless Rotary Encoder](https://www.iinics.com/inductive-bearingless-encoder.html): 베어링 없는 로터+스테이터 분리형 초박형 인덕티브 엔코더. 외경 Ø70~Ø100 · 중공 내경 Ø20~Ø50, 앱솔루트 최대 19bit · 인크리멘탈 최대 32,768 PPR, 정확도 ±0.05°(옵션 ±0.01°), BiSS-C·SSI·UART·ABZ 출력. 로봇 관절·서보 모터용.
+- [IAH · 고분해능 인덕티브 로터리 엔코더 / High-Resolution Inductive Rotary Encoder](https://www.iinics.com/high-resolution-inductive-rotary-encoder.html): 샤프트(IAH50S/IAH40S)·중공축(IAH40H)·빌트인(IAH40HB) 3타입, 앱솔루트 최대 19bit · 인크리멘탈 최대 16,384 PPR, 정확도 ±0.05°, BiSS-C·SSI·UART·ABZ 출력.
 - [IA · 인덕티브 앱솔루트 로터리 엔코더 / Inductive Absolute Rotary Encoder](https://www.iinics.com/inductive-rotary-encoder.html): 샤프트(IA50S/IA40S)·중공축(IA40H)·빌트인(IA40HB), 최대 12bit(4096), SSI 멀티턴 16,384회전, Binary/Gray, Parallel NPN(BFN)·SSI(BFS) 출력.
 - [MA · 마그네틱 앱솔루트 로터리 엔코더 / Magnetic Absolute Rotary Encoder](https://www.iinics.com/magnetic-rotary-encoder.html): 샤프트형, 최대 12bit(4096), SSI 멀티턴 16,384회전, Binary/Gray, Parallel NPN(BFN)·SSI(BFS) 출력, 최대 5,000rpm.
 - [E · 광학식 인크리멘탈 로터리 엔코더 / Optical Incremental Rotary Encoder](https://www.iinics.com/optical-rotary-encoder.html): 샤프트(E50S/E40S)·중공축(E40H)·빌트인(E40HB), 60~3,600 P/R, 최대 응답 150kHz, A·B·Z 출력.
