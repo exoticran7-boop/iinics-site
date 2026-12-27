@@ -266,10 +266,16 @@
     <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.iinics.com/ma-bfs-ko.webp</image:loc>
+      <image:loc>https://www.iinics.com/ma-ko-1.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.iinics.com/ma-bfs-en.webp</image:loc>
+      <image:loc>https://www.iinics.com/ma-ko-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.iinics.com/ma-en-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.iinics.com/ma-en-2.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -277,10 +283,10 @@
     <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.iinics.com/ma-bfn-ko.webp</image:loc>
+      <image:loc>https://www.iinics.com/ma-parallel-ko.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.iinics.com/ma-bfn-en.webp</image:loc>
+      <image:loc>https://www.iinics.com/ma-parallel-en.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -460,23 +466,23 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.iinics.com/ma-bfn-ko.pdf</loc>
-    <lastmod>2026-05-16</lastmod>
+    <loc>https://www.iinics.com/ma-parallel-ko.pdf</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.iinics.com/ma-bfs-ko.pdf</loc>
-    <lastmod>2026-05-16</lastmod>
+    <loc>https://www.iinics.com/ma-ko.pdf</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.iinics.com/ma-bfn-en.pdf</loc>
-    <lastmod>2026-08-30</lastmod>
+    <loc>https://www.iinics.com/ma-parallel-en.pdf</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.iinics.com/ma-bfs-en.pdf</loc>
-    <lastmod>2026-08-30</lastmod>
+    <loc>https://www.iinics.com/ma-en.pdf</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

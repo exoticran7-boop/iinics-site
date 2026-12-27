@@ -43,14 +43,14 @@
 - [IB 에어리어 센서 매뉴얼](https://www.iinics.com/manual-area-sensor.html): PDF (한국어 · English)
 - [ML 마그네틱 리니어 엔코더 매뉴얼](https://www.iinics.com/manual-magnetic-linear-encoder.html): PDF (한국어 · English)
 - [E 광학식 로터리 엔코더 매뉴얼](https://www.iinics.com/manual-optical-rotary-encoder.html): E50S 샤프트 · E40H 중공축 PDF (한국어 · English)
-- [MA 마그네틱 로터리 엔코더 매뉴얼](https://www.iinics.com/manual-magnetic-rotary-encoder.html): BFS(SSI) PDF (한국어 · English)
-- [MA 마그네틱 로터리 패러럴 엔코더 매뉴얼](https://www.iinics.com/manual-magnetic-rotary-parallel-encoder.html): BFN(Parallel) PDF (한국어 · English)
+- [MA 마그네틱 로터리 엔코더 매뉴얼](https://www.iinics.com/manual-magnetic-rotary-encoder.html): 샤프트 · 중공축 · 빌트인, BiSS-C · SSI · UART · 인크리멘탈 PDF (한국어 · English)
+- [MA 마그네틱 로터리 패러럴 엔코더 매뉴얼](https://www.iinics.com/manual-magnetic-rotary-parallel-encoder.html): 샤프트 · 중공축 · 빌트인, Parallel NPN 출력 PDF (한국어 · English)
 - [IA 인덕티브 로터리 엔코더 매뉴얼](https://www.iinics.com/manual-inductive-rotary-encoder.html): 샤프트 · 중공축 · 빌트인, BiSS-C · SSI · UART · 인크리멘탈 PDF (한국어 · English)
 - [IA 인덕티브 로터리 패러럴 엔코더 매뉴얼](https://www.iinics.com/manual-inductive-rotary-parallel-encoder.html): 샤프트 · 중공축 · 빌트인, Parallel NPN 출력 PDF (한국어 · English)
 - [EW 바퀴형 로터리 엔코더 매뉴얼](https://www.iinics.com/manual-wheel-rotary-encoder.html): PDF (한국어 · English)
 - [ECT 엔코더 전용 카운터 매뉴얼](https://www.iinics.com/manual-encoder-counter.html): PDF (한국어 · English)
 
-PDF 파일명 규칙: 시리즈-타입-출력-언어.pdf (예: ma-bfn-en.pdf = MA 마그네틱 · Parallel 출력(BFN) · 영어, ia-parallel-ko.pdf = IA 인덕티브 패러럴 · 한국어). S=샤프트, H=중공축, BFN=Parallel 출력, BFS=SSI 출력, ko=한국어, en=영어.
+PDF 파일명 규칙: 시리즈-언어.pdf, 패러럴 출력 모델은 시리즈-parallel-언어.pdf (예: ma-en.pdf = MA 마그네틱 · 영어, ia-parallel-ko.pdf = IA 인덕티브 패러럴 · 한국어). ko=한국어, en=영어.
 
 ## 회사 소개 (Company)
 
