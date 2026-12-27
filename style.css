@@ -414,17 +414,5 @@ header .submenu.submenu-manual li.grp { background: #FFF9F3; font-size: 12.5px; 
     .mhub-table .grp-row th { padding: 11px 10px; font-size: 14.5px; }
 }
 
-/* 매뉴얼 상세 페이지 — SSI ↔ Parallel 이동 링크, 모바일 다운로드 버튼 폭 */
-.mnl-other {
-    display: block;
-    margin: 0 0 34px;
-    padding: 13px 18px;
-    border: 1.5px solid rgba(255, 127, 0, 0.22);
-    border-radius: 4px;
-    color: #111;
-    font-size: 14px;
-    text-decoration: none;
-}
-.mnl-other span { color: #E06600; font-weight: 700; }
-.mnl-other:hover { border-color: #FF7F00; background: #FFF9F3; }
+/* 매뉴얼 상세 페이지 — 모바일 다운로드 버튼 폭 */
 .mnl-item-head .mnl-btn-dl { box-sizing: border-box; }
