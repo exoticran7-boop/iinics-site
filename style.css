@@ -371,9 +371,10 @@ header nav ul li a.shop-link .shop-icon {
 }
 
 /* ==============================
-   매뉴얼 메뉴 · 목록 — 종류별 그룹
+   제품 · 매뉴얼 메뉴와 목록 — 종류별 그룹 (submenu-manual은 두 메뉴 공용)
 ============================== */
 .submenu li.grp,
+.pct-nav li.grp,
 .mnl-nav li.grp { color: #E06600; font-weight: 700; word-break: keep-all; }
 header .submenu.submenu-manual li.grp { background: #FFF9F3; font-size: 12.5px; padding: 4px 20px; line-height: 1.4; }
 
@@ -390,10 +391,12 @@ header .submenu.submenu-manual li.grp { background: #FFF9F3; font-size: 12.5px; 
     header .submenu.submenu-manual li.grp { padding: 8px 20px 8px 28px; box-sizing: border-box; }
 }
 
-/* 매뉴얼 페이지 왼쪽 목록 */
+/* 제품 · 매뉴얼 페이지 왼쪽 목록 */
+.pct-nav li.grp,
 .mnl-nav li.grp { font-size: 13.5px; padding: 22px 0 7px; border-bottom: 1px solid rgba(255, 127, 0, 0.35); }
 .mnl-nav li.grp:first-child { padding-top: 0; }
 @media (max-width: 960px) {
+    .pct-nav li.grp,
     .mnl-nav li.grp { grid-column: 1 / -1; padding: 12px 0 0; border-bottom: none; }
 }
 
