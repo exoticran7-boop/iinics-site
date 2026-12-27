@@ -156,46 +156,46 @@
   </url>
   <url>
     <loc>https://www.iinics.com/manuals.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.iinics.com/manual-inductive-bearingless-encoder.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.iinics.com/iah-ko-1.webp</image:loc>
+      <image:loc>https://www.iinics.com/iak-ko-1.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.iinics.com/iah-ko-2.webp</image:loc>
+      <image:loc>https://www.iinics.com/iak-ko-2.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.iinics.com/iah-en-1.webp</image:loc>
+      <image:loc>https://www.iinics.com/iak-en-1.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.iinics.com/iah-en-2.webp</image:loc>
+      <image:loc>https://www.iinics.com/iak-en-2.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://www.iinics.com/manual-high-resolution-inductive-rotary-encoder.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.iinics.com/ih-ko-1.webp</image:loc>
+      <image:loc>https://www.iinics.com/iah-rotary-ko-1.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.iinics.com/ih-ko-2.webp</image:loc>
+      <image:loc>https://www.iinics.com/iah-rotary-ko-2.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.iinics.com/ih-en-1.webp</image:loc>
+      <image:loc>https://www.iinics.com/iah-rotary-en-1.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.iinics.com/ih-en-2.webp</image:loc>
+      <image:loc>https://www.iinics.com/iah-rotary-en-2.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://www.iinics.com/manual-programmable-high-speed-counter.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://www.iinics.com/cth-ko-1.webp</image:loc>
@@ -224,7 +224,7 @@
   </url>
   <url>
     <loc>https://www.iinics.com/manual-area-sensor.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://www.iinics.com/ib-ko.webp</image:loc>
@@ -246,7 +246,7 @@
   </url>
   <url>
     <loc>https://www.iinics.com/manual-optical-rotary-encoder.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://www.iinics.com/e50s-ko.webp</image:loc>
@@ -263,53 +263,63 @@
   </url>
   <url>
     <loc>https://www.iinics.com/manual-magnetic-rotary-encoder.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.iinics.com/ma-bfn-ko.webp</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>https://www.iinics.com/ma-bfs-ko.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.iinics.com/ma-bfn-en.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.iinics.com/ma-bfs-en.webp</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://www.iinics.com/manual-inductive-rotary-encoder.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://www.iinics.com/manual-magnetic-rotary-parallel-encoder.html</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.iinics.com/ia-s-bfn-ko.webp</image:loc>
+      <image:loc>https://www.iinics.com/ma-bfn-ko.webp</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://www.iinics.com/ma-bfn-en.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.iinics.com/manual-inductive-rotary-encoder.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
     <image:image>
       <image:loc>https://www.iinics.com/ia-s-bfs-ko.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.iinics.com/ia-s-bfn-en.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.iinics.com/ia-s-bfs-en.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.iinics.com/ia-h-bfn-ko.webp</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>https://www.iinics.com/ia-h-bfs-ko.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.iinics.com/ia-h-bfn-en.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://www.iinics.com/ia-h-bfs-en.webp</image:loc>
     </image:image>
   </url>
   <url>
+    <loc>https://www.iinics.com/manual-inductive-rotary-parallel-encoder.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.iinics.com/ia-s-bfn-ko.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.iinics.com/ia-s-bfn-en.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.iinics.com/ia-h-bfn-ko.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.iinics.com/ia-h-bfn-en.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.iinics.com/manual-wheel-rotary-encoder.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://www.iinics.com/ew-ko.webp</image:loc>
@@ -320,7 +330,7 @@
   </url>
   <url>
     <loc>https://www.iinics.com/manual-encoder-counter.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://www.iinics.com/ect-ko.webp</image:loc>
@@ -608,27 +618,32 @@
   </url>
   <url>
     <loc>https://www.iinics.com/en/manual-area-sensor.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.iinics.com/en/manual-encoder-counter.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.iinics.com/en/manual-high-resolution-inductive-rotary-encoder.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.iinics.com/en/manual-inductive-bearingless-encoder.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.iinics.com/en/manual-inductive-rotary-encoder.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.iinics.com/en/manual-inductive-rotary-parallel-encoder.html</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -638,27 +653,32 @@
   </url>
   <url>
     <loc>https://www.iinics.com/en/manual-magnetic-rotary-encoder.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.iinics.com/en/manual-magnetic-rotary-parallel-encoder.html</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.iinics.com/en/manual-optical-rotary-encoder.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.iinics.com/en/manual-programmable-high-speed-counter.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.iinics.com/en/manual-wheel-rotary-encoder.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.iinics.com/en/manuals.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>

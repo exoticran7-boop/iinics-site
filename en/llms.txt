@@ -38,8 +38,8 @@ Each entry lists the series name, product name and key specifications. Full spec
 ## Manuals
 
 - [All Manuals](https://www.iinics.com/en/manuals.html): list linking to the manual page of each series
-- [IAH Inductive Bearingless Rotary Encoder Manual](https://www.iinics.com/en/manual-inductive-bearingless-encoder.html): PDF (English · Korean)
-- [IH High-Resolution Inductive Rotary Encoder Manual](https://www.iinics.com/en/manual-high-resolution-inductive-rotary-encoder.html): PDF (English · Korean)
+- [IAK High-Resolution Inductive Bearingless Encoder Manual](https://www.iinics.com/en/manual-inductive-bearingless-encoder.html): PDF (English · Korean)
+- [IAH High-Resolution Inductive Rotary Encoder Manual](https://www.iinics.com/en/manual-high-resolution-inductive-rotary-encoder.html): PDF (English · Korean)
 - [CTH Programmable High-Speed Counter Timer Manual](https://www.iinics.com/en/manual-programmable-high-speed-counter.html): PDF (English · Korean). English user manual: https://www.iinics.com/cth-en.pdf
 - [CTH RS232 Modbus RTU Communication Manual (English PDF)](https://www.iinics.com/cth-comm-en_Rev1.pdf): communication specifications, frame structure and address table
 - [CTH Modbus Connection Guide (English PDF)](https://www.iinics.com/cth-guide-en.pdf): step-by-step connection with the CTH communication program, QModMaster and a PLC
@@ -47,8 +47,10 @@ Each entry lists the series name, product name and key specifications. Full spec
 - [IB Area Sensor Manual](https://www.iinics.com/en/manual-area-sensor.html): PDF (English · Korean)
 - [ML Magnetic Linear Encoder Manual](https://www.iinics.com/en/manual-magnetic-linear-encoder.html): PDF (English · Korean)
 - [E Optical Rotary Encoder Manual](https://www.iinics.com/en/manual-optical-rotary-encoder.html): E50S shaft and E40H hollow shaft PDF (English · Korean)
-- [MA Magnetic Rotary Encoder Manual](https://www.iinics.com/en/manual-magnetic-rotary-encoder.html): BFN (Parallel) and BFS (SSI) PDF (English · Korean)
-- [IA Inductive Rotary Encoder Manual](https://www.iinics.com/en/manual-inductive-rotary-encoder.html): shaft (S) and hollow shaft (H) × BFN and BFS PDF (English · Korean)
+- [MA Magnetic Rotary Encoder Manual](https://www.iinics.com/en/manual-magnetic-rotary-encoder.html): BFS (SSI) PDF (English · Korean)
+- [MA Magnetic Rotary Parallel Encoder Manual](https://www.iinics.com/en/manual-magnetic-rotary-parallel-encoder.html): BFN (Parallel) PDF (English · Korean)
+- [IA Inductive Rotary Encoder Manual](https://www.iinics.com/en/manual-inductive-rotary-encoder.html): shaft (S) and hollow shaft (H) × BFS (SSI) PDF (English · Korean)
+- [IA Inductive Rotary Parallel Encoder Manual](https://www.iinics.com/en/manual-inductive-rotary-parallel-encoder.html): shaft (S) and hollow shaft (H) × BFN (Parallel) PDF (English · Korean)
 - [EW Wheel Type Rotary Encoder Manual](https://www.iinics.com/en/manual-wheel-rotary-encoder.html): PDF (English · Korean)
 - [ECT Encoder Counter Manual](https://www.iinics.com/en/manual-encoder-counter.html): PDF (English · Korean)
 
