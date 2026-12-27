@@ -419,3 +419,13 @@ header .submenu.submenu-manual li.grp { background: #FFF9F3; font-size: 12.5px; 
 
 /* 매뉴얼 상세 페이지 — 모바일 다운로드 버튼 폭 */
 .mnl-item-head .mnl-btn-dl { box-sizing: border-box; }
+
+/* ==============================
+   휴대폰(768px 이하): 페이지 왼쪽 목록(사이드바) 숨김 — 이동은 상단 ☰ 메뉴로
+   태블릿 · PC는 그대로
+============================== */
+@media (max-width: 768px) {
+    .pct-sidebar,
+    .mnl-sidebar,
+    .tl-sidebar { display: none; }
+}
