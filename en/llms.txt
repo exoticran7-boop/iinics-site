@@ -22,8 +22,8 @@ This is the English version of the site summary. The Korean version is at https:
 
 Each entry lists the series name, product name and key specifications. Full specifications are on each product page.
 
-- [IAH · Inductive Bearingless Rotary Encoder](https://www.iinics.com/en/inductive-bearingless-encoder.html): ultra-thin inductive encoder with separate rotor and stator and no bearings. Outer diameter Ø70~Ø100, hollow bore Ø20~Ø50, absolute up to 19 bit, incremental up to 32,768 PPR, accuracy ±0.05° (option ±0.01°), BiSS-C · SSI · UART · ABZ outputs. For robot joints and servo motors.
-- [IH · High-Resolution Inductive Rotary Encoder](https://www.iinics.com/en/high-resolution-inductive-rotary-encoder.html): 3 types — shaft (IH50S/IH40S), hollow shaft (IH40H) and built-in (IH40HB). Absolute up to 19 bit, incremental up to 16,384 PPR, accuracy ±0.05°, BiSS-C · SSI · UART · ABZ outputs.
+- [IAK · High-Resolution Inductive Bearingless Encoder](https://www.iinics.com/en/inductive-bearingless-encoder.html): ultra-thin inductive encoder with separate rotor and stator and no bearings. Outer diameter Ø70~Ø100, hollow bore Ø20~Ø50, absolute up to 19 bit, incremental up to 32,768 PPR, accuracy ±0.05° (option ±0.01°), BiSS-C · SSI · UART · ABZ outputs. For robot joints and servo motors.
+- [IAH · High-Resolution Inductive Rotary Encoder](https://www.iinics.com/en/high-resolution-inductive-rotary-encoder.html): 3 types — shaft (IAH50S/IAH40S), hollow shaft (IAH40H) and built-in (IAH40HB). Absolute up to 18 bit, incremental up to 16,384 PPR, accuracy ±0.05°, BiSS-C · SSI · UART · ABZ outputs.
 - [IA · Inductive Absolute Rotary Encoder](https://www.iinics.com/en/inductive-rotary-encoder.html): shaft (IA50S/IA40S), hollow shaft (IA40H) and built-in (IA40HB). Up to 12 bit (4096), SSI multi-turn 16,384 turns, Binary/Gray code, Parallel NPN (BFN) or SSI (BFS) output.
 - [MA · Magnetic Absolute Rotary Encoder](https://www.iinics.com/en/magnetic-rotary-encoder.html): shaft type, up to 12 bit (4096), SSI multi-turn 16,384 turns, Binary/Gray code, Parallel NPN (BFN) or SSI (BFS) output, up to 5,000 rpm.
 - [E · Optical Incremental Rotary Encoder](https://www.iinics.com/en/optical-rotary-encoder.html): shaft (E50S/E40S), hollow shaft (E40H) and built-in (E40HB). 60~3,600 P/R, max. response 150 kHz, A · B · Z outputs.
@@ -38,8 +38,8 @@ Each entry lists the series name, product name and key specifications. Full spec
 ## Manuals
 
 - [All Manuals](https://www.iinics.com/en/manuals.html): list linking to the manual page of each series
-- [IAH Inductive Bearingless Rotary Encoder Manual](https://www.iinics.com/en/manual-inductive-bearingless-encoder.html): PDF (English · Korean)
-- [IH High-Resolution Inductive Rotary Encoder Manual](https://www.iinics.com/en/manual-high-resolution-inductive-rotary-encoder.html): PDF (English · Korean)
+- [IAK High-Resolution Inductive Bearingless Encoder Manual](https://www.iinics.com/en/manual-inductive-bearingless-encoder.html): PDF (English · Korean)
+- [IAH High-Resolution Inductive Rotary Encoder Manual](https://www.iinics.com/en/manual-high-resolution-inductive-rotary-encoder.html): PDF (English · Korean)
 - [CTH Programmable High-Speed Counter Timer Manual](https://www.iinics.com/en/manual-programmable-high-speed-counter.html): PDF (English · Korean). English user manual: https://www.iinics.com/cth-en.pdf
 - [CTH RS232 Modbus RTU Communication Manual (English PDF)](https://www.iinics.com/cth-comm-en_Rev1.pdf): communication specifications, frame structure and address table
 - [CTH Modbus Connection Guide (English PDF)](https://www.iinics.com/cth-guide-en.pdf): step-by-step connection with the CTH communication program, QModMaster and a PLC
@@ -47,12 +47,14 @@ Each entry lists the series name, product name and key specifications. Full spec
 - [IB Area Sensor Manual](https://www.iinics.com/en/manual-area-sensor.html): PDF (English · Korean)
 - [ML Magnetic Linear Encoder Manual](https://www.iinics.com/en/manual-magnetic-linear-encoder.html): PDF (English · Korean)
 - [E Optical Rotary Encoder Manual](https://www.iinics.com/en/manual-optical-rotary-encoder.html): E50S shaft and E40H hollow shaft PDF (English · Korean)
-- [MA Magnetic Rotary Encoder Manual](https://www.iinics.com/en/manual-magnetic-rotary-encoder.html): BFN (Parallel) and BFS (SSI) PDF (English · Korean)
-- [IA Inductive Rotary Encoder Manual](https://www.iinics.com/en/manual-inductive-rotary-encoder.html): shaft (S) and hollow shaft (H) × BFN and BFS PDF (English · Korean)
+- [MA Magnetic Rotary Encoder Manual](https://www.iinics.com/en/manual-magnetic-rotary-encoder.html): BFS (SSI) PDF (English · Korean)
+- [MA Magnetic Rotary Parallel Encoder Manual](https://www.iinics.com/en/manual-magnetic-rotary-parallel-encoder.html): BFN (Parallel) PDF (English · Korean)
+- [IA Inductive Rotary Encoder Manual](https://www.iinics.com/en/manual-inductive-rotary-encoder.html): shaft, hollow shaft and built-in, BiSS-C · SSI · UART · incremental PDF (English · Korean)
+- [IA Inductive Rotary Parallel Encoder Manual](https://www.iinics.com/en/manual-inductive-rotary-parallel-encoder.html): shaft, hollow shaft and built-in, parallel NPN output PDF (English · Korean)
 - [EW Wheel Type Rotary Encoder Manual](https://www.iinics.com/en/manual-wheel-rotary-encoder.html): PDF (English · Korean)
 - [ECT Encoder Counter Manual](https://www.iinics.com/en/manual-encoder-counter.html): PDF (English · Korean)
 
-PDF file naming rule: series-type-output-language.pdf (example: ia-h-bfs-en.pdf = IA inductive · hollow shaft (H) · SSI output (BFS) · English). S = shaft, H = hollow shaft, BFN = Parallel output, BFS = SSI output, ko = Korean, en = English.
+PDF file naming rule: series-type-output-language.pdf (example: ma-bfn-en.pdf = MA magnetic · Parallel output (BFN) · English; ia-parallel-ko.pdf = IA inductive parallel · Korean). S = shaft, H = hollow shaft, BFN = Parallel output, BFS = SSI output, ko = Korean, en = English.
 
 ## Company
 
