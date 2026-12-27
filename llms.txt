@@ -20,14 +20,14 @@
 
 시리즈명 · 제품명 · 핵심 사양 순서입니다. 상세 사양은 각 제품 페이지에 있습니다.
 
-- [IAK · 고분해능 인덕티브 베어링리스 엔코더 / High-Resolution Inductive Bearingless Encoder](https://www.iinics.com/inductive-bearingless-encoder.html): 베어링 없는 로터+스테이터 분리형 초박형 인덕티브 엔코더. 외경 Ø70~Ø100 · 중공 내경 Ø20~Ø50, 앱솔루트 최대 19bit · 인크리멘탈 최대 32,768 PPR, 정확도 ±0.05°(옵션 ±0.01°), BiSS-C·SSI·UART·ABZ 출력. 로봇 관절·서보 모터용.
+- [IAK · 고분해능 인덕티브 베어링리스 엔코더 / High-Resolution Inductive Bearingless Encoder](https://www.iinics.com/inductive-bearingless-encoder.html): 베어링 없는 로터+스테이터 분리형 초박형 인덕티브 엔코더. 외경 Ø70~Ø100 · 중공 내경 Ø20~Ø50, 앱솔루트 최대 19bit · 인크리멘탈 최대 32,768 PPR, 정확도 ±0.05°, BiSS-C·SSI·UART·ABZ 출력. 로봇 관절·서보 모터용.
 - [IAH · 고분해능 인덕티브 로터리 엔코더 / High-Resolution Inductive Rotary Encoder](https://www.iinics.com/high-resolution-inductive-rotary-encoder.html): 샤프트(IAH50S/IAH40S)·중공축(IAH40H)·빌트인(IAH40HB) 3타입, 앱솔루트 최대 18bit · 인크리멘탈 최대 16,384 PPR, 정확도 ±0.05°, BiSS-C·SSI·UART·ABZ 출력.
-- [IA · 인덕티브 앱솔루트 로터리 엔코더 / Inductive Absolute Rotary Encoder](https://www.iinics.com/inductive-rotary-encoder.html): 샤프트(IA50S/IA40S)·중공축(IA40H)·빌트인(IA40HB), 최대 12bit(4096), SSI 멀티턴 16,384회전, Binary/Gray, Parallel NPN(BFN)·SSI(BFS) 출력.
-- [MA · 마그네틱 앱솔루트 로터리 엔코더 / Magnetic Absolute Rotary Encoder](https://www.iinics.com/magnetic-rotary-encoder.html): 샤프트형, 최대 12bit(4096), SSI 멀티턴 16,384회전, Binary/Gray, Parallel NPN(BFN)·SSI(BFS) 출력, 최대 5,000rpm.
+- [IA · 인덕티브 로터리 엔코더 / Inductive Rotary Encoder](https://www.iinics.com/inductive-rotary-encoder.html): 샤프트(IA50S/IA40S)·중공축(IA40H)·빌트인(IA40HB), 앱솔루트 최대 4096 · 인크리멘탈 최대 1024 PPR, 정확도 ±0.2°, BiSS-C·SSI·UART·인크리멘탈·Parallel NPN 출력.
+- [MA · 마그네틱 로터리 엔코더 / Magnetic Rotary Encoder](https://www.iinics.com/magnetic-rotary-encoder.html): 샤프트(MA50S/MA40S)·중공축(MA40H)·빌트인(MA40HB) (중공축·빌트인은 옵션), 앱솔루트 최대 4096 · 인크리멘탈 최대 1024 PPR, 정확도 ±0.2°, BiSS-C·SSI·UART·인크리멘탈·Parallel NPN 출력.
 - [E · 광학식 인크리멘탈 로터리 엔코더 / Optical Incremental Rotary Encoder](https://www.iinics.com/optical-rotary-encoder.html): 샤프트(E50S/E40S)·중공축(E40H)·빌트인(E40HB), 60~3,600 P/R, 최대 응답 150kHz, A·B·Z 출력.
 - [EW · 바퀴형 로터리 엔코더 / Wheel-Type Rotary Encoder](https://www.iinics.com/wheel-rotary-encoder.html): 휠 둘레 200mm, 1펄스 = 1mm~1yd 길이 단위 측정. 컨베이어·이송장치의 이동거리·속도 측정.
 - [ML · 마그네틱 리니어 엔코더 / Magnetic Linear Incremental Encoder](https://www.iinics.com/magnetic-linear-encoder.html): 분해능 1µm~1mm(13단: 1·2·2.5·5·10·20·25·50µm · 0.1·0.2·0.25·0.5·1mm), 응답속도 1µs, 정확도 ±70µm, 자동 신호 보정, IP65/IP67. CNC·반도체 장비 직선 위치 측정.
-- [IB · 에어리어 센서 / Single-Beam Area Sensor](https://www.iinics.com/area-sensor.html): 투과형, 검출거리 0.1~5.0m, 광축피치 20/40mm, 광축수 4~20, IP65, NPN/PNP 출력.
+- [IB · 에어리어 센서 / Single-Beam Area Sensor](https://www.iinics.com/area-sensor.html): 투과형, 검출거리 0.1~5.0m, 광축피치 20/40mm, 광축수 4~20, IP40, NPN/PNP 출력.
 - [CTH · 프로그래머블 고속 카운터 타이머 / Programmable High-Speed Counter Timer](https://www.iinics.com/programmable-high-speed-counter.html): DIN레일형, 최고 계수속도 300kcps(엔코더 x4 체배), 계수범위 -99999~999999, BATCH 카운터, RS232 Modbus RTU 통신.
 - [ECT · 엔코더 전용 카운터 / RPM / Encoder Counter / RPM](https://www.iinics.com/encoder-counter.html): DIN레일형, 계수범위 -99999~999999, RPM 10~10,000, 엔코더 입력 TNV·라인드라이버·SSI 3모델.
 - [엘리베이터 비접촉 스위치 센서 / Elevator Non-Contact Switch Sensor](https://www.iinics.com/elevator-non-contact-switch-sensor.html): 손을 가까이 대기만 하면 버튼이 눌리는 비접촉 스위치. 외광 오동작 방지 특허, 32비트 MCU, 기존 엘리베이터 개조 설치 가능. 인천공항·KTX 역사 등 설치.
