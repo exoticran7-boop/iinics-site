@@ -20,8 +20,8 @@
 
 시리즈명 · 제품명 · 핵심 사양 순서입니다. 상세 사양은 각 제품 페이지에 있습니다.
 
-- [IAK · 인덕티브 베어링리스 로터리 엔코더 / Inductive Bearingless Rotary Encoder](https://www.iinics.com/inductive-bearingless-encoder.html): 베어링 없는 로터+스테이터 분리형 초박형 인덕티브 엔코더. 외경 Ø70~Ø100 · 중공 내경 Ø20~Ø50, 앱솔루트 최대 19bit · 인크리멘탈 최대 32,768 PPR, 정확도 ±0.05°(옵션 ±0.01°), BiSS-C·SSI·UART·ABZ 출력. 로봇 관절·서보 모터용.
-- [IAH · 고분해능 인덕티브 로터리 엔코더 / High-Resolution Inductive Rotary Encoder](https://www.iinics.com/high-resolution-inductive-rotary-encoder.html): 샤프트(IAH50S/IAH40S)·중공축(IAH40H)·빌트인(IAH40HB) 3타입, 앱솔루트 최대 19bit · 인크리멘탈 최대 16,384 PPR, 정확도 ±0.05°, BiSS-C·SSI·UART·ABZ 출력.
+- [IAK · 고분해능 인덕티브 베어링리스 엔코더 / High-Resolution Inductive Bearingless Encoder](https://www.iinics.com/inductive-bearingless-encoder.html): 베어링 없는 로터+스테이터 분리형 초박형 인덕티브 엔코더. 외경 Ø70~Ø100 · 중공 내경 Ø20~Ø50, 앱솔루트 최대 19bit · 인크리멘탈 최대 32,768 PPR, 정확도 ±0.05°(옵션 ±0.01°), BiSS-C·SSI·UART·ABZ 출력. 로봇 관절·서보 모터용.
+- [IAH · 고분해능 인덕티브 로터리 엔코더 / High-Resolution Inductive Rotary Encoder](https://www.iinics.com/high-resolution-inductive-rotary-encoder.html): 샤프트(IAH50S/IAH40S)·중공축(IAH40H)·빌트인(IAH40HB) 3타입, 앱솔루트 최대 18bit · 인크리멘탈 최대 16,384 PPR, 정확도 ±0.05°, BiSS-C·SSI·UART·ABZ 출력.
 - [IA · 인덕티브 앱솔루트 로터리 엔코더 / Inductive Absolute Rotary Encoder](https://www.iinics.com/inductive-rotary-encoder.html): 샤프트(IA50S/IA40S)·중공축(IA40H)·빌트인(IA40HB), 최대 12bit(4096), SSI 멀티턴 16,384회전, Binary/Gray, Parallel NPN(BFN)·SSI(BFS) 출력.
 - [MA · 마그네틱 앱솔루트 로터리 엔코더 / Magnetic Absolute Rotary Encoder](https://www.iinics.com/magnetic-rotary-encoder.html): 샤프트형, 최대 12bit(4096), SSI 멀티턴 16,384회전, Binary/Gray, Parallel NPN(BFN)·SSI(BFS) 출력, 최대 5,000rpm.
 - [E · 광학식 인크리멘탈 로터리 엔코더 / Optical Incremental Rotary Encoder](https://www.iinics.com/optical-rotary-encoder.html): 샤프트(E50S/E40S)·중공축(E40H)·빌트인(E40HB), 60~3,600 P/R, 최대 응답 150kHz, A·B·Z 출력.
@@ -45,12 +45,12 @@
 - [E 광학식 로터리 엔코더 매뉴얼](https://www.iinics.com/manual-optical-rotary-encoder.html): E50S 샤프트 · E40H 중공축 PDF (한국어 · English)
 - [MA 마그네틱 로터리 엔코더 매뉴얼](https://www.iinics.com/manual-magnetic-rotary-encoder.html): BFS(SSI) PDF (한국어 · English)
 - [MA 마그네틱 로터리 패러럴 엔코더 매뉴얼](https://www.iinics.com/manual-magnetic-rotary-parallel-encoder.html): BFN(Parallel) PDF (한국어 · English)
-- [IA 인덕티브 로터리 엔코더 매뉴얼](https://www.iinics.com/manual-inductive-rotary-encoder.html): 샤프트(S) · 중공축(H) × BFS(SSI) PDF (한국어 · English)
-- [IA 인덕티브 로터리 패러럴 엔코더 매뉴얼](https://www.iinics.com/manual-inductive-rotary-parallel-encoder.html): 샤프트(S) · 중공축(H) × BFN(Parallel) PDF (한국어 · English)
+- [IA 인덕티브 로터리 엔코더 매뉴얼](https://www.iinics.com/manual-inductive-rotary-encoder.html): 샤프트 · 중공축 · 빌트인, BiSS-C · SSI · UART · 인크리멘탈 PDF (한국어 · English)
+- [IA 인덕티브 로터리 패러럴 엔코더 매뉴얼](https://www.iinics.com/manual-inductive-rotary-parallel-encoder.html): 샤프트 · 중공축 · 빌트인, Parallel NPN 출력 PDF (한국어 · English)
 - [EW 바퀴형 로터리 엔코더 매뉴얼](https://www.iinics.com/manual-wheel-rotary-encoder.html): PDF (한국어 · English)
 - [ECT 엔코더 전용 카운터 매뉴얼](https://www.iinics.com/manual-encoder-counter.html): PDF (한국어 · English)
 
-PDF 파일명 규칙: 시리즈-타입-출력-언어.pdf (예: ia-h-bfs-en.pdf = IA 인덕티브 · 중공축(H) · SSI 출력(BFS) · 영어). S=샤프트, H=중공축, BFN=Parallel 출력, BFS=SSI 출력, ko=한국어, en=영어.
+PDF 파일명 규칙: 시리즈-타입-출력-언어.pdf (예: ma-bfn-en.pdf = MA 마그네틱 · Parallel 출력(BFN) · 영어, ia-parallel-ko.pdf = IA 인덕티브 패러럴 · 한국어). S=샤프트, H=중공축, BFN=Parallel 출력, BFS=SSI 출력, ko=한국어, en=영어.
 
 ## 회사 소개 (Company)
 

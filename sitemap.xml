@@ -288,16 +288,16 @@
     <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.iinics.com/ia-s-bfs-ko.webp</image:loc>
+      <image:loc>https://www.iinics.com/ia-ko-1.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.iinics.com/ia-s-bfs-en.webp</image:loc>
+      <image:loc>https://www.iinics.com/ia-en-1.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.iinics.com/ia-h-bfs-ko.webp</image:loc>
+      <image:loc>https://www.iinics.com/ia-ko-2.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.iinics.com/ia-h-bfs-en.webp</image:loc>
+      <image:loc>https://www.iinics.com/ia-en-2.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -305,16 +305,10 @@
     <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://www.iinics.com/ia-s-bfn-ko.webp</image:loc>
+      <image:loc>https://www.iinics.com/ia-parallel-ko.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://www.iinics.com/ia-s-bfn-en.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.iinics.com/ia-h-bfn-ko.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.iinics.com/ia-h-bfn-en.webp</image:loc>
+      <image:loc>https://www.iinics.com/ia-parallel-en.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -486,43 +480,23 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.iinics.com/ia-s-bfn-ko.pdf</loc>
-    <lastmod>2026-05-16</lastmod>
+    <loc>https://www.iinics.com/ia-parallel-ko.pdf</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.iinics.com/ia-s-bfs-ko.pdf</loc>
-    <lastmod>2026-05-16</lastmod>
+    <loc>https://www.iinics.com/ia-ko.pdf</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.iinics.com/ia-h-bfn-ko.pdf</loc>
-    <lastmod>2026-05-16</lastmod>
+    <loc>https://www.iinics.com/ia-parallel-en.pdf</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.iinics.com/ia-h-bfs-ko.pdf</loc>
-    <lastmod>2026-05-16</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://www.iinics.com/ia-s-bfn-en.pdf</loc>
-    <lastmod>2026-08-30</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://www.iinics.com/ia-s-bfs-en.pdf</loc>
-    <lastmod>2026-08-30</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://www.iinics.com/ia-h-bfn-en.pdf</loc>
-    <lastmod>2026-08-30</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://www.iinics.com/ia-h-bfs-en.pdf</loc>
-    <lastmod>2026-08-30</lastmod>
+    <loc>https://www.iinics.com/ia-en.pdf</loc>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
