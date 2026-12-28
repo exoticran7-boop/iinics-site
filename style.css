@@ -469,7 +469,8 @@ header .submenu.submenu-manual li.grp { background: #FFF9F3; font-size: 12.5px; 
 .bk *{box-sizing:border-box}
 .bk-hero{background:#141416;color:#fff;border-radius:18px;overflow:hidden;display:grid;grid-template-columns:1.05fr .95fr}
 .bk-hero-t{padding:44px 40px 36px}
-.bk-series{font-family:'Oxanium',monospace;font-size:14px;color:#FF9A33;margin:0 0 14px}
+@font-face{font-family:'Oxanium Var';src:url('oxanium-variable-latin.woff2') format('woff2');font-weight:200 800;font-style:normal;font-display:swap}
+.bk-series{font-family:'Oxanium Var','Oxanium',monospace;font-size:18px;font-weight:700;letter-spacing:.3px;line-height:1.2;color:#FF9A33;margin:0 0 14px}
 .bk h1{font-size:34px;line-height:1.3;font-weight:700;margin:0;color:#fff}
 .bk-en{font-family:'Oxanium',monospace;font-size:15px;color:#B9BDC4;margin:8px 0 22px}
 .bk-lead{font-size:15.5px;line-height:1.85;color:#E4E6EA;margin:0;max-width:30em}
