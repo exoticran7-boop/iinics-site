@@ -428,9 +428,9 @@
 
   /* 슬릿 이동 + 광선 동기 (3.5s 공통 시계, 슬릿 주기 56px) */
   .ore-slits-move { animation: ore-slide 3.5s linear infinite; }
-  @keyframes ore-slide { to { transform: translateX(-56px); } }
+  @keyframes ore-slide { to { transform: translateX(56px); } }
   .ore-lightbeam { animation: ore-beam 3.5s linear infinite; }
-  @keyframes ore-beam { 0%, 14.2% { opacity: 1; } 14.3%, 64.2% { opacity: 0; } 64.3%, 100% { opacity: 1; } }
+  @keyframes ore-beam { 0%, 35.7% { opacity: 1; } 35.8%, 85.6% { opacity: 0; } 85.7%, 100% { opacity: 1; } }
   @media (prefers-reduced-motion: reduce) { .ore-slits-move { animation: none; } .ore-lightbeam { animation: none; opacity: 1; } }
 
   .ore-opt-txt { position: relative; z-index: 1; padding: 38px 36px 38px 14px; }
@@ -866,6 +866,7 @@
                   <rect x="60" y="96" width="320" height="28" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,178,90,0.5)" stroke-width="1.5"/>
                   <g clip-path="url(#ore-disk-clip)">
                     <g class="ore-slits-move" fill="rgba(255,127,0,0.65)">
+                      <rect x="4"   y="98" width="28" height="24"/>
                       <rect x="60"  y="98" width="28" height="24"/>
                       <rect x="116" y="98" width="28" height="24"/>
                       <rect x="172" y="98" width="28" height="24"/>
