@@ -443,7 +443,7 @@ header .submenu.submenu-manual li.grp { background: #FFF9F3; font-size: 12.5px; 
 .cmp td + td, .cmp tbody th + td { border-left: 1px solid rgba(255, 127, 0, 0.12); }
 .cmp td small { display: block; font-size: 12.5px; color: #555; }
 .cmp tr.big td { font-size: 17px; font-weight: 700; }
-.cmp tr.big td small { font-weight: 400; }
+.cmp tr.big td small { display: inline; margin-left: 5px; font-size: 13px; font-weight: 400; }
 .cmp .opt { color: #555; font-weight: 400; }
 @media (max-width: 700px) {
     .cmp table, .cmp tbody, .cmp thead { display: block; }
@@ -456,7 +456,8 @@ header .submenu.submenu-manual li.grp { background: #FFF9F3; font-size: 12.5px; 
     .cmp tbody th span { display: inline; margin-left: 6px; font-size: 11px; }
     .cmp td { padding: 10px 5px; font-size: 12.5px; }
     .cmp td small { font-size: 11.5px; }
-    .cmp tr.big td { font-size: 14.5px; }
+    .cmp tr.big td { font-size: 14.5px; white-space: nowrap; padding-left: 2px; padding-right: 2px; }
+    .cmp tr.big td small { margin-left: 3px; font-size: 11px; }
     .cmp td[colspan] { grid-column: 1 / -1; font-size: 13.5px; }
     .cmp tbody th + td { border-left: none; }
 }
