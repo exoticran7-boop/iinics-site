@@ -586,3 +586,24 @@ header .submenu.submenu-manual li.grp { background: #FFF9F3; font-size: 12.5px; 
 @media(max-width:900px){.bk-tabs button{padding:14px 2px 12px}.bk-sec>h2{font-size:19px;padding:11px 16px}.bk-size-b.m{grid-template-columns:1fr}.bk-in{grid-template-columns:1fr;gap:18px}.bk-mount{grid-template-columns:1fr}}
 .bk [class$='-video']{margin:26px 0 0}
 .bk h1 + .bk-lead{margin-top:20px}
+
+/* ==============================
+   제품 페이지 새 디자인 — MA · ML 추가분 (감지 원리 그림, 4열 표 등)
+============================== */
+.bk .mle-hero-cta{margin-top:22px}
+.bk-why.three{grid-template-columns:repeat(3,1fr)}.bk-why .wide{grid-column:1/-1}
+.bk-res{display:flex;flex-wrap:wrap;gap:8px;padding:16px 0 0}
+.bk-res button{font:inherit;font-family:'Noto Sans KR',sans-serif;font-size:15px;padding:9px 16px;border-radius:999px;border:1.5px solid rgba(255,127,0,.35);background:#fff;color:#15171A;cursor:pointer}
+.bk-res button[aria-selected=true]{background:#FF7F00;border-color:#FF7F00;color:#fff;font-weight:700}
+.bk-res button:focus-visible{outline:3px solid #15171A;outline-offset:2px}
+.bk-resout{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:12px;padding:16px 0 0}
+.bk-resout div{background:#FFF6EC;border-radius:12px;padding:16px 18px}
+.bk-resout span{font-size:13.5px;color:#555}.bk-resout b{display:block;font-size:26px;font-weight:700;color:#E06600;margin-top:2px}
+.bk .cmp.c4 col.k{width:16%}
+.bk-bits.two{grid-template-columns:1fr 1fr!important}.bk-bits.two i{height:22px}
+.bk-sense.lin svg{max-width:none!important}.bk-shead{font-size:21px;font-weight:700;margin:0 0 12px;color:#15171A}.bk-slist{list-style:none;margin:20px 0 0;padding:0}.bk-slist li{padding:12px 0;border-top:1px solid rgba(255,127,0,.22);font-size:14.5px;line-height:1.7;color:#333}.bk-slist b{display:block;color:#E06600;font-size:15px}.bk-sense.lin .bk-anim-btn{left:auto!important;right:10px!important;top:10px;bottom:auto}
+@media(max-width:900px){.bk-why.three{grid-template-columns:1fr}.bk-res{gap:6px}.bk-res button{font-size:13.5px;padding:8px 12px}.bk-resout{grid-template-columns:1fr 1fr}.bk-resout div:last-child{grid-column:1/-1}.bk-resout b{font-size:22px}}
+@media(max-width:700px){.cmp.c4 tr{grid-template-columns:repeat(4,1fr)}.cmp.c4 thead th{font-size:11.5px;padding:8px 2px}.cmp.c4 td{font-size:11.5px;padding:9px 2px}.cmp.c4 td[colspan]{font-size:13px;padding:10px 8px}}
+.bk-stxt{margin:0;font-size:15.5px;line-height:1.85;color:#333}.bk-sense{position:relative;background:#F3F1EE;border-radius:14px;padding:14px}.bk-sense svg{background:none!important;max-width:320px;margin:0 auto}.bk-read{display:grid;grid-template-columns:1fr 1.4fr;gap:12px;margin-bottom:22px}.bk-read>div{border:1.5px solid rgba(255,127,0,.28);border-radius:12px;padding:14px 16px}.bk-read span{font-size:13.5px;color:#555}.bk-read b{display:block;font-family:Oxanium,monospace;font-size:26px;font-weight:600;color:#E06600;margin-top:2px;font-variant-numeric:tabular-nums}.bk-read .bk-bitbox{grid-column:1/-1}.bk-read .bk-bits{display:grid;grid-template-columns:repeat(12,1fr);gap:5px;padding:0;border:0;margin-top:9px}.bk-bits i{height:16px;border-radius:3px;background:#EDE7DF}.bk-bits i.on{background:#FF7F00}@media(max-width:900px){.bk-read{grid-template-columns:1fr 1fr}}
+.bk-tabs.two{grid-template-columns:1fr 1fr}
+.bk .mre-hero-cta{margin-top:22px}
