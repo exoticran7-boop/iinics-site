@@ -142,7 +142,7 @@
   ]
 }
 </script>
-<link href="../style.css?v=20261229" rel="stylesheet"/>
+<link href="../style.css?v=20261230" rel="stylesheet"/>
 <style>
   @font-face {
     font-family: 'Oxanium';
@@ -698,7 +698,7 @@
 <section aria-label="Key specifications" class="ire-statgrid">
 <div class="ire-stat">
 <div class="ire-stat-num">4,096<small> P/R</small></div>
-              <div class="ire-stat-lbl">Max. Resolution (Absolute)</div>
+              <div class="ire-stat-lbl">Max. Resolution (Serial)</div>
 
 </div>
 <div class="ire-stat">
@@ -785,6 +785,25 @@
               </div>
 </article>
 </section>
+
+      <div class="ire-divider"><h3 class="ire-divider-lbl">Output Types · Comparison</h3></div>
+      <section class="cmp" aria-label="Output type comparison">
+        <table>
+          <colgroup><col class="k"><col><col><col></colgroup>
+          <thead><tr><th scope="col">Item</th><th scope="col">Serial<span>Absolute</span></th><th scope="col">Incremental<span>A · B · Z</span></th><th scope="col">Parallel<span>Absolute</span></th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Output</th><td>BiSS-C · SSI · UART<small>RS-422</small></td><td>A · B · Z pulses<small>Totem pole · NPN · Voltage · Line driver</small></td><td>10-bit parallel (2⁰–2⁹)<small>NPN open collector</small></td></tr>
+            <tr class="big"><th scope="row">Resolution</th><td>16 – 4,096</td><td>16 – 1,024<small>PPR</small></td><td>16 – 1,024</td></tr>
+            <tr><th scope="row">Output Code</th><td>Binary<small>Gray also selectable on SSI</small></td><td>–</td><td>Binary / Gray selectable</td></tr>
+            <tr><th scope="row">Signal</th><td>Clock 0.1 – 2 MHz<small>UART 115,200 / 230,400 bps</small></td><td>Load current NPN 20 mA max.<small>Totem pole · Voltage 10 mA max.</small></td><td>Load current 20 mA max.<small>Residual voltage 1.0 VDC max.</small></td></tr>
+            <tr><th scope="row">Housing</th><td>Shaft · Hollow-shaft · Built-in</td><td>Shaft · Hollow-shaft · Built-in</td><td>Shaft · Built-in<small class="opt">Hollow-shaft (IA40H): option</small></td></tr>
+            <tr><th scope="row">Power Supply</th><td colspan="3"><b>5 VDC</b> or <b>12 – 24 VDC</b> · Current consumption 100 mA max. (no load)</td></tr>
+            <tr><th scope="row">Accuracy</th><td colspan="3">±0.2° max. · Repeatability ±1 LSB</td></tr>
+            <tr><th scope="row">Speed</th><td colspan="3">Max. response 4,500 RPM · Max. allowable 5,000 RPM</td></tr>
+            <tr><th scope="row">Operating Temp.</th><td colspan="3">−10 to 70 °C (option −40 to 80 °C)</td></tr>
+          </tbody>
+        </table>
+      </section>
 
 <div class="ire-divider"><h3 class="ire-divider-lbl">Technology · Sensing Principle</h3></div>
 <section aria-label="How inductive absolute sensing works" class="ire-ind">
