@@ -652,9 +652,9 @@
 <div class="bk">
 <section class="bk-hero" aria-label="제품 소개">
  <div class="bk-hero-t"><p class="bk-series" lang="en">IA Series</p><h1>인덕티브<br>로터리 엔코더</h1><p class="bk-en" lang="en">Inductive Rotary Encoder</p>
- <p class="bk-lead">전자기 유도로 회전 위치를 읽는 로터리 엔코더입니다. 광학 부품이 없어 내구성이 좋고 외부 자기장에 강하며, 샤프트 · 중공축 · 빌트인 세 가지 외형으로 제공됩니다.</p></div>
+ <p class="bk-lead">전자기 유도 원리로 회전 위치를 검출하는 인덕티브 로터리 엔코더. 광학 부품을 사용하지 않아 내구성이 우수하고 외부 자기장 간섭에 강하며, 샤프트 타입 · 중공축 타입 · 빌트인 타입의 세 가지 외형으로 제공됩니다.</p></div>
  <div class="bk-hero-p" style="background:#DADBDD"><img style="object-fit:cover" src="inductive-rotary-encoder-shaft.jpg" alt="인덕티브 로터리 엔코더 샤프트 타입"></div>
- <div class="bk-facts"><div><b>4,096</b><span>최대 분해능<br>통신형 기준</span></div><div><b>±0.2°</b><span>정확도<br>반복 정밀도 ±1 LSB</span></div><div><b>5,000<small>RPM</small></b><span>최대 허용 회전수<br>최대 응답 4,500 RPM</span></div><div><b>5 · 12 ~ 24<small>VDC</small></b><span>전원 전압<br>소비 전류 100mA 이하</span></div></div>
+ <div class="bk-facts"><div><b>4,096</b><span>분해능 (최대)<br>통신형 기준</span></div><div><b>±0.2°</b><span>정확도<br>반복 정밀도 ±1 LSB</span></div><div><b>5,000<small>rpm</small></b><span>최대 허용 회전수<br>최대 응답 4,500 rpm</span></div><div><b>5 / 12 ~ 24<small>VDC</small></b><span>전원 전압<br>소비 전류 100 mA 이하</span></div></div>
 </section>
 
 <section class="bk-sec" aria-labelledby="bk-h-size"><h2 id="bk-h-size">모델 구성</h2>
@@ -664,10 +664,10 @@
 
 <section class="bk-sec" aria-labelledby="bk-h-why"><h2 id="bk-h-why">제품 특징</h2>
  <div class="bk-why">
- <article><h3>켜자마자 위치를 압니다</h3><p>앱솔루트 모델은 각도마다 고유한 코드를 출력합니다. 전원을 켜는 순간 현재 위치를 알 수 있어 원점 복귀가 필요 없고, 정전 뒤에도 위치를 잃지 않습니다.</p></article>
- <article><h3>외부 자기장에 강합니다</h3><p>전자기 유도 방식이라 모터나 마그네트 척처럼 자기장이 강한 곳 옆에서도 안정적으로 동작합니다. 광학 부품이 없어 오염 · 습기 환경에도 잘 맞습니다.</p></article>
- <article><h3>코드와 회전 방향을 고릅니다</h3><p>SSI와 패러럴 출력은 Binary와 Gray 코드 중에서 선택합니다. 회전 방향도 시계 방향 증가(F)와 반시계 방향 증가(R) 중에서 고를 수 있습니다.</p></article>
- <article><h3>출력은 세 가지 방식입니다</h3><p>BiSS-C · SSI · UART 통신형, A · B · Z 인크리멘탈, 10비트 병렬 패러럴 가운데 장비에 맞는 방식을 선택합니다.</p></article>
+ <article><h3>앱솔루트 위치 검출</h3><p>앱솔루트 모델은 회전각마다 고유한 코드를 출력합니다. 전원 투입 즉시 절대 위치를 출력하므로 원점 복귀가 필요 없으며, 정전 후에도 위치 정보를 유지합니다.</p></article>
+ <article><h3>인덕티브 스캐닝 · 내환경성</h3><p>전자기 유도 방식으로 모터 · 마그네트 척 등 강한 자기장 주변에서도 안정적으로 동작합니다. 광학 부품을 사용하지 않아 오염 · 습기 환경에 적합합니다.</p></article>
+ <article><h3>출력 코드 · 회전 방향 선택</h3><p>SSI 및 패러럴 출력은 Binary / Gray 코드를 선택할 수 있습니다. 회전 방향은 시계 방향 증가(F) 또는 반시계 방향 증가(R)로 지정합니다.</p></article>
+ <article><h3>3가지 출력 방식</h3><p>BiSS-C · SSI · UART 통신 출력, 인크리멘탈 A, B, Z 상 출력, 10 bit 패러럴 출력을 지원합니다.</p></article>
  </div>
 </section>
 
@@ -676,14 +676,14 @@
           <colgroup><col class="k"><col><col><col></colgroup>
           <thead><tr><th scope="col">구분</th><th scope="col">통신형<span>Absolute · Serial</span></th><th scope="col">인크리멘탈<span>Incremental</span></th><th scope="col">패러럴<span>Absolute · Parallel</span></th></tr></thead>
           <tbody>
-            <tr><th scope="row">출력<span lang="en">Output</span></th><td>BiSS-C · SSI · UART<small>RS-422</small></td><td>A · B · Z 펄스<small>Totem pole · NPN · 전압 · 라인드라이버</small></td><td>10비트 병렬 (2⁰~2⁹)<small>NPN 오픈 콜렉터</small></td></tr>
+            <tr><th scope="row">제어 출력<span lang="en">Control output</span></th><td>BiSS-C · SSI · UART<small>RS-422</small></td><td>A, B, Z 상<small>Totem pole 출력 · NPN 오픈 콜렉터 출력 · 전압 출력 · Line driver 출력</small></td><td>10 bit 패러럴 (2⁰~2⁹)<small>NPN 오픈 콜렉터 출력</small></td></tr>
             <tr class="big"><th scope="row">분해능<span lang="en">Resolution</span></th><td>16 ~ 4,096</td><td>16 ~ 1,024<small>PPR</small></td><td>16 ~ 1,024</td></tr>
             <tr><th scope="row">출력 코드<span lang="en">Code</span></th><td>Binary<small>SSI는 Gray도 선택 가능</small></td><td>–</td><td>Binary / Gray 선택</td></tr>
-            <tr><th scope="row">신호 사양<span lang="en">Signal</span></th><td>클럭 0.1 ~ 2MHz<small>UART 115,200 / 230,400bps</small></td><td>부하전류 NPN 20mA 이하<small>Totem pole · 전압 10mA 이하</small></td><td>부하전류 20mA 이하<small>잔류전압 1.0VDC 이하</small></td></tr>
+            <tr><th scope="row">신호 사양<span lang="en">Signal</span></th><td>클럭 0.1 ~ 2 MHz<small>UART 115,200 / 230,400 bps</small></td><td>NPN 오픈 콜렉터 출력: 부하 전류 20 mA 이하<small>Totem pole 출력 · 전압 출력: 10 mA 이하</small></td><td>부하 전류 20 mA 이하<small>잔류 전압 1.0 VDC 이하</small></td></tr>
             <tr><th scope="row">외형<span lang="en">Housing</span></th><td>샤프트 · 중공축 · 빌트인</td><td>샤프트 · 중공축 · 빌트인</td><td>샤프트 · 빌트인<small class="opt">중공축(IA40H)은 옵션</small></td></tr>
-            <tr><th scope="row">전원 전압<span lang="en">Power</span></th><td colspan="3"><b>5VDC</b> 또는 <b>12 ~ 24VDC</b> · 소비 전류 100mA 이하 (무부하 시)</td></tr>
+            <tr><th scope="row">전원 전압<span lang="en">Power</span></th><td colspan="3"><b>5 VDC</b> 또는 <b>12 ~ 24 VDC</b> · 소비 전류 100 mA 이하 (무부하)</td></tr>
             <tr><th scope="row">정확도<span lang="en">Accuracy</span></th><td colspan="3">±0.2° 이하 · 반복 정밀도 ±1 LSB</td></tr>
-            <tr><th scope="row">회전수<span lang="en">Speed</span></th><td colspan="3">최대 응답 4,500 RPM · 최대 허용 5,000 RPM</td></tr>
+            <tr><th scope="row">회전수<span lang="en">Speed</span></th><td colspan="3">최대 응답 4,500 rpm · 최대 허용 5,000 rpm</td></tr>
           </tbody>
         </table>
       </section></section>
@@ -691,7 +691,7 @@
 <script>(function(){var O="",M=[['IA50S','샤프트 타입','s','Ø50','축경 Ø6 · Ø8',''],['IA40S','샤프트 타입','s','Ø40','축경 Ø6 · Ø8',''],['IA40H','중공축 타입','h','Ø40','축내경 Ø6 · Ø8',"\ud328\ub7ec\ub7f4 \ucd9c\ub825\uc740 \uc635\uc158"],['IA40HB','빌트인 타입','b','Ø40','축내경 Ø6 · Ø8',O]],I={"s": "inductive-rotary-encoder-shaft.jpg", "h": "inductive-rotary-encoder-hollow-shaft.jpg", "b": "inductive-rotary-encoder-built-in.jpg"},t=document.querySelector('.bk-tabs'),dl=document.getElementById('bk-dl');
 function r(a,b,c){return '<div><dt>'+a+'</dt><dd>'+b+(c?'<small>'+c+'</small>':'')+'</dd></div>'}
 function show(i){var m=M[i];document.getElementById('bk-img').src=I[m[2]];document.getElementById('bk-img').alt=m[0]+' '+m[1];
-dl.innerHTML=r('외형',m[1],m[5])+r('하우징 외경',m[3])+r('축',m[4])+r('통신형 분해능','16 ~ 4,096')+r('인크리멘탈 분해능','16 ~ 1,024 PPR')+r('패러럴 분해능','16 ~ 1,024')+r('최대 응답 회전수','4,500 RPM');
+dl.innerHTML=r('외형',m[1],m[5])+r('하우징 외경',m[3])+r('축',m[4])+r('통신형 분해능','16 ~ 4,096')+r('인크리멘탈 분해능','16 ~ 1,024 PPR')+r('패러럴 분해능','16 ~ 1,024')+r('최대 응답 회전수','4,500 rpm');
 t.querySelectorAll('button').forEach(function(b,k){b.setAttribute('aria-selected',k==i)})}
 M.forEach(function(m,i){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.innerHTML='<b>'+m[0]+'</b>';b.onclick=function(){show(i)};t.appendChild(b)});show(0)})()</script>
 
