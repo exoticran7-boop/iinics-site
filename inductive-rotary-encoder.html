@@ -112,7 +112,7 @@
 }
 </script>
 
-<link rel="stylesheet" href="style.css?v=20261229">
+<link rel="stylesheet" href="style.css?v=20261230">
 
 <style>
   @font-face {
@@ -703,8 +703,8 @@
           <section class="ire-statgrid" aria-label="핵심 사양 요약">
             <div class="ire-stat">
               <div class="ire-stat-num">4,096<small> P/R</small></div>
-              <div class="ire-stat-lbl">최대 분해능 (앱솔루트)</div>
-              <div class="ire-stat-lbl-en" lang="en">Max. Resolution (Absolute)</div>
+              <div class="ire-stat-lbl">최대 분해능 (통신형 기준)</div>
+              <div class="ire-stat-lbl-en" lang="en">Max. Resolution (Serial)</div>
             </div>
             <div class="ire-stat">
               <div class="ire-stat-num">±0.2<small> °</small></div>
@@ -832,6 +832,25 @@
           </section>
 
           <!-- ★ TECHNOLOGY — 인덕티브 앱솔루트 원리 -->
+      <div class="ire-divider"><h3 class="ire-divider-lbl">Output Types · 출력 방식 비교</h3></div>
+      <section class="cmp" aria-label="출력 방식 비교">
+        <table>
+          <colgroup><col class="k"><col><col><col></colgroup>
+          <thead><tr><th scope="col">구분</th><th scope="col">통신형<span>Absolute · Serial</span></th><th scope="col">인크리멘탈<span>Incremental</span></th><th scope="col">패러럴<span>Absolute · Parallel</span></th></tr></thead>
+          <tbody>
+            <tr><th scope="row">출력<span lang="en">Output</span></th><td>BiSS-C · SSI · UART<small>RS-422</small></td><td>A · B · Z 펄스<small>Totem pole · NPN · 전압 · 라인드라이버</small></td><td>10비트 병렬 (2⁰~2⁹)<small>NPN 오픈 콜렉터</small></td></tr>
+            <tr class="big"><th scope="row">분해능<span lang="en">Resolution</span></th><td>16 ~ 4,096</td><td>16 ~ 1,024<small>PPR</small></td><td>16 ~ 1,024</td></tr>
+            <tr><th scope="row">출력 코드<span lang="en">Code</span></th><td>Binary<small>SSI는 Gray도 선택 가능</small></td><td>–</td><td>Binary / Gray 선택</td></tr>
+            <tr><th scope="row">신호 사양<span lang="en">Signal</span></th><td>클럭 0.1 ~ 2MHz<small>UART 115,200 / 230,400bps</small></td><td>부하전류 NPN 20mA 이하<small>Totem pole · 전압 10mA 이하</small></td><td>부하전류 20mA 이하<small>잔류전압 1.0VDC 이하</small></td></tr>
+            <tr><th scope="row">외형<span lang="en">Housing</span></th><td>샤프트 · 중공축 · 빌트인</td><td>샤프트 · 중공축 · 빌트인</td><td>샤프트 · 빌트인<small class="opt">중공축(IA40H)은 옵션</small></td></tr>
+            <tr><th scope="row">전원 전압<span lang="en">Power</span></th><td colspan="3"><b>5VDC</b> 또는 <b>12 ~ 24VDC</b> · 소비 전류 100mA 이하 (무부하 시)</td></tr>
+            <tr><th scope="row">정확도<span lang="en">Accuracy</span></th><td colspan="3">±0.2° 이하 · 반복 정밀도 ±1 LSB</td></tr>
+            <tr><th scope="row">회전수<span lang="en">Speed</span></th><td colspan="3">최대 응답 4,500 RPM · 최대 허용 5,000 RPM</td></tr>
+            <tr><th scope="row">사용 온도<span lang="en">Temp.</span></th><td colspan="3">−10 ~ 70℃ (옵션 −40 ~ 80℃)</td></tr>
+          </tbody>
+        </table>
+      </section>
+
           <div class="ire-divider"><h3 class="ire-divider-lbl">Technology · 감지 원리</h3></div>
 
           <section class="ire-ind" aria-label="인덕티브 앱솔루트 감지 원리 설명">
