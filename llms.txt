@@ -24,7 +24,7 @@
 - [IAH · 고분해능 인덕티브 로터리 엔코더 / High-Resolution Inductive Rotary Encoder](https://www.iinics.com/high-resolution-inductive-rotary-encoder.html): 샤프트(IAH50S/IAH40S)·중공축(IAH40H)·빌트인(IAH40HB) 3타입, 앱솔루트 최대 18bit · 인크리멘탈 최대 16,384 PPR, 정확도 ±0.05°, BiSS-C·SSI·UART·ABZ 출력.
 - [IA · 인덕티브 로터리 엔코더 / Inductive Rotary Encoder](https://www.iinics.com/inductive-rotary-encoder.html): 샤프트(IA50S/IA40S)·중공축(IA40H)·빌트인(IA40HB), 앱솔루트 최대 4096 · 인크리멘탈 최대 1024 PPR, 정확도 ±0.2°, BiSS-C·SSI·UART·인크리멘탈·Parallel NPN 출력.
 - [MA · 마그네틱 로터리 엔코더 / Magnetic Rotary Encoder](https://www.iinics.com/magnetic-rotary-encoder.html): 샤프트(MA50S/MA40S)·중공축(MA40H)·빌트인(MA40HB) (중공축·빌트인은 옵션), 앱솔루트 최대 4096 · 인크리멘탈 최대 1024 PPR, 정확도 ±0.2°, BiSS-C·SSI·UART·인크리멘탈·Parallel NPN 출력.
-- [E · 광학식 인크리멘탈 로터리 엔코더 / Optical Incremental Rotary Encoder](https://www.iinics.com/optical-rotary-encoder.html): 샤프트(E50S/E40S)·중공축(E40H)·빌트인(E40HB), 60~3,600 P/R, 최대 응답 150kHz, A·B·Z 출력.
+- [E · 광학식 인크리멘탈 로터리 엔코더 / Optical Incremental Rotary Encoder](https://www.iinics.com/optical-rotary-encoder.html): 샤프트(E50S/E40S)·중공축(E40H)·빌트인(E40HB), 60~3,600 P/R, 최대 응답 주파수 샤프트 300kHz · 중공축·빌트인 150kHz, A·B·Z 출력.
 - [EW · 바퀴형 로터리 엔코더 / Wheel-Type Rotary Encoder](https://www.iinics.com/wheel-rotary-encoder.html): 휠 둘레 200mm, 1펄스 = 1mm~1yd 길이 단위 측정. 컨베이어·이송장치의 이동거리·속도 측정.
 - [ML · 마그네틱 리니어 엔코더 / Magnetic Linear Incremental Encoder](https://www.iinics.com/magnetic-linear-encoder.html): 분해능 1µm~1mm(13단: 1·2·2.5·5·10·20·25·50µm · 0.1·0.2·0.25·0.5·1mm), 응답속도 1µs, 정확도 ±70µm, 자동 신호 보정, IP65/IP67. CNC·반도체 장비 직선 위치 측정.
 - [IB · 에어리어 센서 / Single-Beam Area Sensor](https://www.iinics.com/area-sensor.html): 투과형, 검출거리 0.1~5.0m, 광축피치 20/40mm, 광축수 4~20, IP40, NPN/PNP 출력.
