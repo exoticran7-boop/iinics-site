@@ -698,6 +698,28 @@
           </tbody>
         </table>
       </section></section>
+<section class="bk-sec" aria-labelledby="bk-h-sense"><h2 id="bk-h-sense">How it works</h2>
+ <div class="bk-inst"><div class="bk-sense lin"><svg viewBox="0 0 520 350" role="img" aria-label="Diagram of the rotating rotor above and the fixed stator below facing each other, with a high-frequency magnetic field between them">
+ <g transform="translate(170 250) scale(1 .36)">
+  <path d="M-124 0A124 124 0 0 0 124 0v28A124 124 0 0 1 -124 28z" fill="#C9BFB3"/><path d="M-58 0A58 58 0 0 1 58 0v28A58 58 0 0 0 -58 28z" fill="#DAD2C7"/><path d="M-124 0A124 124 0 1 0 124 0A124 124 0 1 0 -124 0M-58 0A58 58 0 1 1 58 0A58 58 0 1 1 -58 0" fill="#fff" fill-rule="evenodd" stroke="#15171A" stroke-width="3"/>
+  <circle id="ia-tx1" r="116" fill="none" stroke="#8A9099" stroke-width="3" stroke-dasharray="10 7"/><circle id="ia-tx2" r="66" fill="none" stroke="#8A9099" stroke-width="3" stroke-dasharray="10 7"/>
+  <g fill="none" stroke-width="3" stroke-linejoin="round"><path id="ia-rxc" stroke="#FF7F00"/><path id="ia-rxs" stroke="#FF7F00"/></g>
+ </g>
+ <g id="ia-fld" fill="none" stroke="#F5B800" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 6"><path d="M70 244V126M110 262V144M150 270V152M190 270V152M230 262V144M270 244V126"/></g>
+ <g transform="translate(170 110) scale(1 .36)">
+  <path d="M-124 0A124 124 0 0 0 124 0v28A124 124 0 0 1 -124 28z" fill="#0E0F12"/><path d="M-58 0A58 58 0 0 1 58 0v28A58 58 0 0 0 -58 28z" fill="#4A505B"/>
+  <g id="ia-rot"><path d="M-124 0A124 124 0 1 0 124 0A124 124 0 1 0 -124 0M-58 0A58 58 0 1 1 58 0A58 58 0 1 1 -58 0" fill="#2B2F36" fill-rule="evenodd"/><g id="ia-lobes" fill="#FF7F00"></g></g>
+ </g>
+ <g font-family="Noto Sans KR,sans-serif" fill="#15171A"><path d="M300 110H326M300 196H326M300 258H326" stroke="#8A9099" stroke-width="1.2"/>
+  <text x="332" y="107" font-size="13.5" font-weight="700">Rotor (rotating)</text><text x="332" y="125" font-size="11.5" fill="#555">Conductive pattern · unpowered</text>
+  <text x="332" y="200" font-size="12.5" font-weight="700" fill="#8A6A00">High-frequency magnetic field</text>
+  <text x="332" y="255" font-size="13.5" font-weight="700">Stator (fixed)</text><text x="332" y="273" font-size="11.5" fill="#555">Transmit coil · receive coil</text><text x="332" y="289" font-size="11.5" fill="#555">Signal processing circuit</text></g>
+ <g font-family="Noto Sans KR,sans-serif" font-size="11.5" fill="#555"><path d="M96 330h18" stroke="#8A9099" stroke-width="2.5" stroke-dasharray="5 3"/><text x="120" y="334">Transmit coil</text><path d="M214 330h18" stroke="#FF7F00" stroke-width="2.5"/><text x="238" y="334">Receive coil</text></g>
+ </svg><button type="button" class="bk-anim-btn" id="bk-sbtn" aria-pressed="false">Pause</button></div>
+ <div><h3 class="bk-shead">Stator and rotor — two circuit boards detect the absolute angle</h3>
+ <p class="bk-stxt">The fixed stator and the rotor mounted on the rotating shaft face each other across a constant gap. Only the stator is powered; the rotor is a passive part with no power supply or wiring.</p>
+ <p class="bk-stxt" style="margin-top:14px">When the transmit coil on the stator generates a high-frequency magnetic field, the conductive pattern on the rotating rotor modulates the field according to the angle. The angle is calculated from the signal induced in the receive coil, and the absolute position is output as soon as power is applied.</p></div></div>
+</section>
 </div>
 <script>(function(){var O="",M=[['IA50S','Shaft type','s5','Ø50','Shaft Ø6 · Ø8',''],['IA40S','Shaft type','s','Ø40','Shaft Ø6 · Ø8',''],['IA40H','Hollow-shaft type','h','Ø40','Bore Ø6 · Ø8',"Parallel output: option"],['IA40HB','Built-in type','b','Ø40','Bore Ø6 · Ø8',O]],I={"s": "../inductive-rotary-encoder-shaft.jpg", "s5": "../inductive-rotary-encoder-ia50s.jpg", "h": "../inductive-rotary-encoder-hollow-shaft.jpg", "b": "../inductive-rotary-encoder-built-in.jpg"},t=document.querySelector('.bk-tabs'),dl=document.getElementById('bk-dl');
 function r(a,b,c){return '<div><dt>'+a+'</dt><dd>'+b+(c?'<small>'+c+'</small>':'')+'</dd></div>'}
@@ -705,6 +727,15 @@ function show(i){var m=M[i];document.getElementById('bk-img').src=I[m[2]];docume
 dl.innerHTML=r('Housing',m[1],m[5])+r('Housing diameter',m[3])+r('Shaft',m[4])+r('Serial resolution','16 – 4,096')+r('Incremental resolution','16 – 1,024 PPR')+r('Parallel resolution','16 – 1,024')+r('Max. response speed','4,500 rpm');
 t.querySelectorAll('button').forEach(function(b,k){b.setAttribute('aria-selected',k==i)})}
 M.forEach(function(m,i){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.innerHTML='<b>'+m[0]+'</b>';b.onclick=function(){show(i)};t.appendChild(b)});show(0)})()</script>
+<script>(function(){var G=function(x){return document.getElementById(x)},bt=G('bk-sbtn'),a=20,ph=0,run=true,last=0,h='';
+function pt(r,d){var q=d*Math.PI/180;return (r*Math.sin(q)).toFixed(1)+' '+(-r*Math.cos(q)).toFixed(1)}
+for(var i=0;i<4;i++){var d=i*90;h+='<path d="M'+pt(70,d)+'A70 70 0 0 1 '+pt(70,d+45)+'L'+pt(112,d+45)+'A112 112 0 0 0 '+pt(112,d)+'Z"/>'}G('ia-lobes').innerHTML=h;
+function coil(f){var p='';for(var i=0;i<=180;i++){var q=i*2*Math.PI/180,r=91+15*f(4*q);p+=(i?'L':'M')+(r*Math.sin(q)).toFixed(1)+' '+(-r*Math.cos(q)).toFixed(1)}return p+'Z'}
+G('ia-rxs').setAttribute('d',coil(Math.sin));G('ia-rxc').setAttribute('d',coil(Math.cos));
+function draw(){G('ia-rot').setAttribute('transform','rotate('+a.toFixed(2)+')');G('ia-fld').setAttribute('stroke-dashoffset',ph.toFixed(1));G('ia-tx1').setAttribute('stroke-dashoffset',(-ph*1.5).toFixed(1));G('ia-tx2').setAttribute('stroke-dashoffset',(ph*1.5).toFixed(1))}
+function step(t){if(!run)return;if(last){a=(a+(t-last)*.028)%360;ph=(ph+(t-last)*.04)%187}last=t;draw();requestAnimationFrame(step)}
+bt.onclick=function(){run=!run;last=0;bt.textContent=run?'Pause':'Play';bt.setAttribute('aria-pressed',!run);if(run)requestAnimationFrame(step)};
+draw();if(matchMedia('(prefers-reduced-motion:reduce)').matches){run=false;bt.textContent='Play'}else requestAnimationFrame(step)})();</script>
 </div>
 </div>
 </div>
