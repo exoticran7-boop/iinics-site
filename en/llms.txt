@@ -22,8 +22,8 @@ This is the English version of the site summary. The Korean version is at https:
 
 Each entry lists the series name, product name and key specifications. Full specifications are on each product page.
 
-- [IAK · High-Resolution Inductive Bearingless Encoder](https://www.iinics.com/en/inductive-bearingless-encoder.html): ultra-thin inductive encoder with separate rotor and stator and no bearings. Outer diameter Ø70~Ø100, hollow bore Ø20~Ø50, absolute up to 19 bit, incremental up to 32,768 PPR, accuracy ±0.05°, BiSS-C · SSI · UART · ABZ outputs. For robot joints and servo motors.
-- [IAH · High-Resolution Inductive Rotary Encoder](https://www.iinics.com/en/high-resolution-inductive-rotary-encoder.html): 3 types — shaft (IAH50S/IAH40S), hollow shaft (IAH40H) and built-in (IAH40HB). Absolute up to 18 bit, incremental up to 16,384 PPR, accuracy ±0.05°, BiSS-C · SSI · UART · ABZ outputs.
+- [IAH · High-Resolution Inductive Bearingless Encoder](https://www.iinics.com/en/inductive-bearingless-encoder.html): ultra-thin inductive encoder with separate rotor and stator and no bearings. Outer diameter Ø70~Ø100, hollow bore Ø20~Ø50, absolute up to 19 bit, incremental up to 32,768 PPR, accuracy ±0.05°, BiSS-C · SSI · UART · ABZ outputs. For robot joints and servo motors.
+- [IAK · High-Resolution Inductive Rotary Encoder](https://www.iinics.com/en/high-resolution-inductive-rotary-encoder.html): 3 types — shaft (IAK50S/IAK40S), hollow shaft (IAK40H) and built-in (IAK40HB). Absolute up to 18 bit, incremental up to 16,384 PPR, accuracy ±0.05°, BiSS-C · SSI · UART · ABZ outputs.
 - [IA · Inductive Rotary Encoder](https://www.iinics.com/en/inductive-rotary-encoder.html): shaft (IA50S/IA40S), hollow shaft (IA40H) and built-in (IA40HB). Absolute up to 4096, incremental up to 1024 PPR, accuracy ±0.2°, BiSS-C · SSI · UART · incremental · parallel NPN outputs.
 - [MA · Magnetic Rotary Encoder](https://www.iinics.com/en/magnetic-rotary-encoder.html): shaft (MA50S/MA40S), hollow shaft (MA40H) and built-in (MA40HB) (hollow shaft and built-in optional). Absolute up to 4096, incremental up to 1024 PPR, accuracy ±0.2°, BiSS-C · SSI · UART · incremental · parallel NPN outputs.
 - [E · Optical Incremental Rotary Encoder](https://www.iinics.com/en/optical-rotary-encoder.html): shaft (E50S/E40S), hollow shaft (E40H) and built-in (E40HB). 60~3,600 P/R, max. response frequency 300 kHz (shaft) · 150 kHz (hollow shaft and built-in), A · B · Z outputs.
@@ -38,8 +38,8 @@ Each entry lists the series name, product name and key specifications. Full spec
 ## Manuals
 
 - [All Manuals](https://www.iinics.com/en/manuals.html): list linking to the manual page of each series
-- [IAK High-Resolution Inductive Bearingless Encoder Manual](https://www.iinics.com/en/manual-inductive-bearingless-encoder.html): PDF (English · Korean)
-- [IAH High-Resolution Inductive Rotary Encoder Manual](https://www.iinics.com/en/manual-high-resolution-inductive-rotary-encoder.html): PDF (English · Korean)
+- [IAH High-Resolution Inductive Bearingless Encoder Manual](https://www.iinics.com/en/manual-inductive-bearingless-encoder.html): PDF (English · Korean)
+- [IAK High-Resolution Inductive Rotary Encoder Manual](https://www.iinics.com/en/manual-high-resolution-inductive-rotary-encoder.html): PDF (English · Korean)
 - [CTH Programmable High-Speed Counter Timer Manual](https://www.iinics.com/en/manual-programmable-high-speed-counter.html): PDF (English · Korean). English user manual: https://www.iinics.com/cth-en.pdf
 - [CTH RS232 Modbus RTU Communication Manual (English PDF)](https://www.iinics.com/cth-comm-en_Rev1.pdf): communication specifications, frame structure and address table
 - [CTH Modbus Connection Guide (English PDF)](https://www.iinics.com/cth-guide-en.pdf): step-by-step connection with the CTH communication program, QModMaster and a PLC
