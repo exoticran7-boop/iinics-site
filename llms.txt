@@ -20,8 +20,8 @@
 
 시리즈명 · 제품명 · 핵심 사양 순서입니다. 상세 사양은 각 제품 페이지에 있습니다.
 
-- [IAK · 고분해능 인덕티브 베어링리스 엔코더 / High-Resolution Inductive Bearingless Encoder](https://www.iinics.com/inductive-bearingless-encoder.html): 베어링 없는 로터+스테이터 분리형 초박형 인덕티브 엔코더. 외경 Ø70~Ø100 · 중공 내경 Ø20~Ø50, 앱솔루트 최대 19bit · 인크리멘탈 최대 32,768 PPR, 정확도 ±0.05°, BiSS-C·SSI·UART·ABZ 출력. 로봇 관절·서보 모터용.
-- [IAH · 고분해능 인덕티브 로터리 엔코더 / High-Resolution Inductive Rotary Encoder](https://www.iinics.com/high-resolution-inductive-rotary-encoder.html): 샤프트(IAH50S/IAH40S)·중공축(IAH40H)·빌트인(IAH40HB) 3타입, 앱솔루트 최대 18bit · 인크리멘탈 최대 16,384 PPR, 정확도 ±0.05°, BiSS-C·SSI·UART·ABZ 출력.
+- [IAH · 고분해능 인덕티브 베어링리스 엔코더 / High-Resolution Inductive Bearingless Encoder](https://www.iinics.com/inductive-bearingless-encoder.html): 베어링 없는 로터+스테이터 분리형 초박형 인덕티브 엔코더. 외경 Ø70~Ø100 · 중공 내경 Ø20~Ø50, 앱솔루트 최대 19bit · 인크리멘탈 최대 32,768 PPR, 정확도 ±0.05°, BiSS-C·SSI·UART·ABZ 출력. 로봇 관절·서보 모터용.
+- [IAK · 고분해능 인덕티브 로터리 엔코더 / High-Resolution Inductive Rotary Encoder](https://www.iinics.com/high-resolution-inductive-rotary-encoder.html): 샤프트(IAK50S/IAK40S)·중공축(IAK40H)·빌트인(IAK40HB) 3타입, 앱솔루트 최대 18bit · 인크리멘탈 최대 16,384 PPR, 정확도 ±0.05°, BiSS-C·SSI·UART·ABZ 출력.
 - [IA · 인덕티브 로터리 엔코더 / Inductive Rotary Encoder](https://www.iinics.com/inductive-rotary-encoder.html): 샤프트(IA50S/IA40S)·중공축(IA40H)·빌트인(IA40HB), 앱솔루트 최대 4096 · 인크리멘탈 최대 1024 PPR, 정확도 ±0.2°, BiSS-C·SSI·UART·인크리멘탈·Parallel NPN 출력.
 - [MA · 마그네틱 로터리 엔코더 / Magnetic Rotary Encoder](https://www.iinics.com/magnetic-rotary-encoder.html): 샤프트(MA50S/MA40S)·중공축(MA40H)·빌트인(MA40HB) (중공축·빌트인은 옵션), 앱솔루트 최대 4096 · 인크리멘탈 최대 1024 PPR, 정확도 ±0.2°, BiSS-C·SSI·UART·인크리멘탈·Parallel NPN 출력.
 - [E · 광학식 인크리멘탈 로터리 엔코더 / Optical Incremental Rotary Encoder](https://www.iinics.com/optical-rotary-encoder.html): 샤프트(E50S/E40S)·중공축(E40H)·빌트인(E40HB), 60~3,600 P/R, 최대 응답 주파수 샤프트 300kHz · 중공축·빌트인 150kHz, A·B·Z 출력.
@@ -36,8 +36,8 @@
 ## 사용설명서 (Manuals)
 
 - [사용설명서 목록 / All Manuals](https://www.iinics.com/manuals.html): 시리즈별 설명서 페이지로 연결되는 목록
-- [IAK 고분해능 인덕티브 베어링리스 엔코더 매뉴얼](https://www.iinics.com/manual-inductive-bearingless-encoder.html): PDF (한국어 · English)
-- [IAH 고분해능 인덕티브 로터리 엔코더 매뉴얼](https://www.iinics.com/manual-high-resolution-inductive-rotary-encoder.html): PDF (한국어 · English)
+- [IAH 고분해능 인덕티브 베어링리스 엔코더 매뉴얼](https://www.iinics.com/manual-inductive-bearingless-encoder.html): PDF (한국어 · English)
+- [IAK 고분해능 인덕티브 로터리 엔코더 매뉴얼](https://www.iinics.com/manual-high-resolution-inductive-rotary-encoder.html): PDF (한국어 · English)
 - [CTH 프로그래머블 고속 카운터 타이머 매뉴얼](https://www.iinics.com/manual-programmable-high-speed-counter.html): PDF (한국어 · English), RS232 Modbus RTU 통신 매뉴얼: https://www.iinics.com/cth-comm-ko_Rev1.pdf
 - [CTH Modbus Monitor (PC 프로그램)](https://www.iinics.com/cs1.html#cth-modbus-monitor): CTH 실시간 모니터링 · 설정 읽기/쓰기 · 리셋, Windows 10/11 64비트, RS232 연결. 내려받기: 한국어판 https://www.iinics.com/CTH_Modbus_Monitor_KR.zip · 영문판 https://www.iinics.com/CTH_Modbus_Monitor_EN.zip
 - [IB 에어리어 센서 매뉴얼](https://www.iinics.com/manual-area-sensor.html): PDF (한국어 · English)
